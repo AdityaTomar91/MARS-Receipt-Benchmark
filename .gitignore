@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.csv
+*.zip
+*.log
+*.jpg
+*.png
+*.safetensors
+*.traineddata
+.venv/
+ocr/
+layout/
+.local/
+.project/
+.settings/
+*.tmp

@@ -1,0 +1,437 @@
+{
+  "split": {
+    "test": {
+      "documents": 219,
+      "sellers": 76,
+      "readable": 165,
+      "gold_proposed": 111
+    },
+    "train": {
+      "documents": 345,
+      "sellers": 126,
+      "readable": 265,
+      "gold_proposed": 193
+    },
+    "cal": {
+      "documents": 196,
+      "sellers": 51,
+      "readable": 154,
+      "gold_proposed": 96
+    }
+  },
+  "timings_s": {
+    "seconds": 0.5413,
+    "latency": 1.0608
+  },
+  "truncated": 2,
+  "matched": {
+    "25": {
+      "ocr": {
+        "accepted": 54,
+        "errors": 31,
+        "review": 165,
+        "risk": 0.57407
+      },
+      "rule": {
+        "accepted": 54,
+        "errors": 22,
+        "review": 165,
+        "risk": 0.40741
+      },
+      "layout": {
+        "accepted": 54,
+        "errors": 13,
+        "review": 165,
+        "risk": 0.24074
+      },
+      "observed": {
+        "accepted": 54,
+        "errors": 20,
+        "review": 165,
+        "risk": 0.37037
+      },
+      "margin": {
+        "accepted": 54,
+        "errors": 10,
+        "review": 165,
+        "risk": 0.18519
+      },
+      "full": {
+        "accepted": 54,
+        "errors": 10,
+        "review": 165,
+        "risk": 0.18519
+      }
+    },
+    "50": {
+      "ocr": {
+        "accepted": 109,
+        "errors": 51,
+        "review": 110,
+        "risk": 0.46789
+      },
+      "rule": {
+        "accepted": 109,
+        "errors": 52,
+        "review": 110,
+        "risk": 0.47706
+      },
+      "layout": {
+        "accepted": 109,
+        "errors": 41,
+        "review": 110,
+        "risk": 0.37615
+      },
+      "observed": {
+        "accepted": 109,
+        "errors": 42,
+        "review": 110,
+        "risk": 0.38532
+      },
+      "margin": {
+        "accepted": 109,
+        "errors": 42,
+        "review": 110,
+        "risk": 0.38532
+      },
+      "full": {
+        "accepted": 109,
+        "errors": 42,
+        "review": 110,
+        "risk": 0.38532
+      }
+    },
+    "75": {
+      "ocr": {
+        "accepted": 164,
+        "errors": 84,
+        "review": 55,
+        "risk": 0.5122
+      },
+      "rule": {
+        "accepted": 164,
+        "errors": 85,
+        "review": 55,
+        "risk": 0.51829
+      },
+      "layout": {
+        "accepted": 164,
+        "errors": 76,
+        "review": 55,
+        "risk": 0.46341
+      },
+      "observed": {
+        "accepted": 164,
+        "errors": 76,
+        "review": 55,
+        "risk": 0.46341
+      },
+      "margin": {
+        "accepted": 164,
+        "errors": 75,
+        "review": 55,
+        "risk": 0.45732
+      },
+      "full": {
+        "accepted": 164,
+        "errors": 75,
+        "review": 55,
+        "risk": 0.45732
+      }
+    },
+    "100": {
+      "ocr": {
+        "accepted": 165,
+        "errors": 85,
+        "review": 54,
+        "risk": 0.51515
+      },
+      "rule": {
+        "accepted": 165,
+        "errors": 85,
+        "review": 54,
+        "risk": 0.51515
+      },
+      "layout": {
+        "accepted": 165,
+        "errors": 76,
+        "review": 54,
+        "risk": 0.46061
+      },
+      "observed": {
+        "accepted": 165,
+        "errors": 76,
+        "review": 54,
+        "risk": 0.46061
+      },
+      "margin": {
+        "accepted": 165,
+        "errors": 76,
+        "review": 54,
+        "risk": 0.46061
+      },
+      "full": {
+        "accepted": 165,
+        "errors": 76,
+        "review": 54,
+        "risk": 0.46061
+      }
+    }
+  },
+  "bootstrap": {
+    "draws": 2000,
+    "capped": 0,
+    "risk": {
+      "ocr": [
+        0.24691,
+        0.68808
+      ],
+      "rule": [
+        0.2647,
+        0.6475
+      ],
+      "layout": [
+        0.1875,
+        0.54026
+      ],
+      "observed": [
+        0.18103,
+        0.56001
+      ],
+      "margin": [
+        0.17643,
+        0.5539
+      ],
+      "full": [
+        0.16455,
+        0.56165
+      ]
+    },
+    "full_minus": {
+      "ocr": [
+        -0.24762,
+        0.10715
+      ],
+      "rule": [
+        -0.20931,
+        0.0082
+      ],
+      "layout": [
+        -0.09641,
+        0.10102
+      ],
+      "observed": [
+        -0.12951,
+        0.1712
+      ],
+      "margin": [
+        -0.05197,
+        0.0381
+      ]
+    }
+  },
+  "conformal": {
+    "page": {
+      "q": 0.8892323,
+      "covered": 203,
+      "mean_set_size": 1.86,
+      "sellers_missed": 11,
+      "accepted": 31,
+      "errors": 2,
+      "review": 188,
+      "risk": 0.06452
+    },
+    "seller": {
+      "q": 0.8995596,
+      "covered": 205,
+      "mean_set_size": 1.94,
+      "sellers_missed": 9,
+      "accepted": 27,
+      "errors": 1,
+      "review": 192,
+      "risk": 0.03704
+    }
+  },
+  "matched_to_singletons": {
+    "page": {
+      "ocr": {
+        "accepted": 31,
+        "errors": 18,
+        "review": 188,
+        "risk": 0.58065
+      },
+      "rule": {
+        "accepted": 31,
+        "errors": 8,
+        "review": 188,
+        "risk": 0.25806
+      },
+      "layout": {
+        "accepted": 31,
+        "errors": 3,
+        "review": 188,
+        "risk": 0.09677
+      },
+      "observed": {
+        "accepted": 31,
+        "errors": 16,
+        "review": 188,
+        "risk": 0.51613
+      },
+      "margin": {
+        "accepted": 31,
+        "errors": 1,
+        "review": 188,
+        "risk": 0.03226
+      },
+      "full": {
+        "accepted": 31,
+        "errors": 3,
+        "review": 188,
+        "risk": 0.09677
+      }
+    },
+    "seller": {
+      "ocr": {
+        "accepted": 27,
+        "errors": 14,
+        "review": 192,
+        "risk": 0.51852
+      },
+      "rule": {
+        "accepted": 27,
+        "errors": 7,
+        "review": 192,
+        "risk": 0.25926
+      },
+      "layout": {
+        "accepted": 27,
+        "errors": 2,
+        "review": 192,
+        "risk": 0.07407
+      },
+      "observed": {
+        "accepted": 27,
+        "errors": 13,
+        "review": 192,
+        "risk": 0.48148
+      },
+      "margin": {
+        "accepted": 27,
+        "errors": 1,
+        "review": 192,
+        "risk": 0.03704
+      },
+      "full": {
+        "accepted": 27,
+        "errors": 1,
+        "review": 192,
+        "risk": 0.03704
+      }
+    }
+  },
+  "previous_file_limits": {
+    "85": {
+      "no_prior": 46,
+      "correct_passed": 12,
+      "wrong_passed": 16,
+      "correct_blocked": 23,
+      "wrong_blocked": 12
+    },
+    "100": {
+      "no_prior": 46,
+      "correct_passed": 20,
+      "wrong_passed": 18,
+      "correct_blocked": 15,
+      "wrong_blocked": 10
+    },
+    "120": {
+      "no_prior": 46,
+      "correct_passed": 24,
+      "wrong_passed": 20,
+      "correct_blocked": 11,
+      "wrong_blocked": 8
+    }
+  },
+  "missing_at_half": {
+    "ocr": 32,
+    "rule": 26,
+    "layout": 28,
+    "observed": 37,
+    "margin": 23,
+    "full": 28
+  },
+  "simulated_orders": {
+    "current": {
+      "correct_blocked": 0,
+      "wrong_passed": 29,
+      "wrong_blocked": 13,
+      "correct_passed": 67
+    },
+    "stale_low": {
+      "correct_blocked": 67,
+      "wrong_passed": 24,
+      "wrong_blocked": 18,
+      "correct_passed": 0
+    },
+    "amended_high": {
+      "correct_blocked": 0,
+      "wrong_passed": 34,
+      "wrong_blocked": 8,
+      "correct_passed": 67
+    },
+    "missing": {
+      "correct_blocked": 67,
+      "wrong_passed": 0,
+      "wrong_blocked": 42,
+      "correct_passed": 0
+    }
+  },
+  "scenarios": [
+    {
+      "minutes": 1.5,
+      "hourly": 20,
+      "penalty": 5,
+      "review_error": 0.01,
+      "all_review": 120.45,
+      "methods": {
+        "ocr": 315.5,
+        "rule": 320.5,
+        "layout": 265.5,
+        "observed": 270.5,
+        "margin": 270.5,
+        "full": 270.5
+      }
+    },
+    {
+      "minutes": 1.5,
+      "hourly": 20,
+      "penalty": 50,
+      "review_error": 0.01,
+      "all_review": 219.0,
+      "methods": {
+        "ocr": 2660.0,
+        "rule": 2710.0,
+        "layout": 2160.0,
+        "observed": 2210.0,
+        "margin": 2210.0,
+        "full": 2210.0
+      }
+    },
+    {
+      "minutes": 4,
+      "hourly": 30,
+      "penalty": 50,
+      "review_error": 0.03,
+      "all_review": 766.5,
+      "methods": {
+        "ocr": 2935.0,
+        "rule": 2985.0,
+        "layout": 2435.0,
+        "observed": 2485.0,
+        "margin": 2485.0,
+        "full": 2485.0
+      }
+    }
+  ]
+}

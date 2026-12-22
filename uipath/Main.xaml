@@ -1,0 +1,54 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <x:Members>
+    <x:Property Name="in_PythonExe" Type="InArgument(x:String)" />
+    <x:Property Name="in_Repo" Type="InArgument(x:String)" />
+    <x:Property Name="in_Data" Type="InArgument(x:String)" />
+    <x:Property Name="out_Report" Type="OutArgument(x:String)" />
+  </x:Members>
+  <sap2010:WorkflowViewState.IdRef>ActivityBuilder_1</sap2010:WorkflowViewState.IdRef>
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="24">
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Text.RegularExpressions</x:String>
+      <x:String>System.Threading.Tasks</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="20">
+      <AssemblyReference>Microsoft.VisualBasic.Core</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Diagnostics.Process</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Runtime</AssemblyReference>
+      <AssemblyReference>System.Text.RegularExpressions</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="MARS | Audit extraction and recovery" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <ui:LogMessage DisplayName="Begin isolated audit" Level="Info" Message="[&quot;Running local sandbox checks&quot;]" sap2010:WorkflowViewState.IdRef="LogMessage_1" />
+    <ui:InvokeCode ContinueOnError="{x:Null}" Code='If String.IsNullOrEmpty(repo) OrElse String.IsNullOrEmpty(folder) OrElse String.IsNullOrEmpty(py) Then Throw New System.ArgumentException("Supply absolute paths for in_PythonExe, in_Repo, in_Data.")&#10;If Not System.IO.Path.IsPathFullyQualified(repo) OrElse Not System.IO.Path.IsPathFullyQualified(folder) OrElse Not System.IO.Path.IsPathFullyQualified(py) Then Throw New System.ArgumentException("Absolute paths required.")&#10;Dim worker As String = System.IO.Path.Combine(repo, "robot.py")&#10;If Not System.IO.File.Exists(worker) Then Throw New System.IO.FileNotFoundException(worker)&#10;Dim cfg As New System.Diagnostics.ProcessStartInfo(py)&#10;cfg.WorkingDirectory = repo&#10;cfg.UseShellExecute = False&#10;cfg.CreateNoWindow = True&#10;cfg.ArgumentList.Add(worker)&#10;cfg.ArgumentList.Add(folder)&#10;Using child As System.Diagnostics.Process = System.Diagnostics.Process.Start(cfg)&#10;    If Not child.WaitForExit(900000) Then&#10;        child.Kill(True)&#10;        Throw New System.TimeoutException("Audit exceeded fifteen minutes.")&#10;    End If&#10;    If child.ExitCode &lt;&gt; 0 Then Throw New System.Exception("Audit failed. Check the Python environment and caches.")&#10;End Using&#10;reportPath = System.IO.Path.Combine(folder, "robot-audit.json")&#10;If Not System.IO.File.Exists(reportPath) Then Throw New System.Exception("Missing aggregate report.")' DisplayName="Run Python and verify the aggregate report" sap2010:WorkflowViewState.IdRef="InvokeCode_1">
+      <ui:InvokeCode.Arguments>
+        <InArgument x:TypeArguments="x:String" x:Key="py">[in_PythonExe]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="repo">[in_Repo]</InArgument>
+        <InArgument x:TypeArguments="x:String" x:Key="folder">[in_Data]</InArgument>
+        <OutArgument x:TypeArguments="x:String" x:Key="reportPath">[out_Report]</OutArgument>
+      </ui:InvokeCode.Arguments>
+    </ui:InvokeCode>
+    <ui:LogMessage DisplayName="Complete audit" Level="Info" Message="[&quot;Audit report written&quot;]" sap2010:WorkflowViewState.IdRef="LogMessage_2" />
+  </Sequence>
+</Activity>

@@ -1,0 +1,48 @@
+{
+  "name": "MARS_ResearchAudit",
+  "description": "Run serial Tryton checks and evaluate cached document scores locally.",
+  "main": "Main.xaml",
+  "projectId": "26de9e1f-acfe-4eae-919c-6a3f392432ef",
+  "dependencies": {
+    "UiPath.System.Activities": "[25.10.0]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "25.10.0.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "isPausable": true,
+    "requiresUserInteraction": false,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ]
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": []
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "7be64596-2a9a-4114-b0a2-fc006aaed5c8",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "targetFramework": "Windows"
+}

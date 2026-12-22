@@ -1,0 +1,10 @@
+{
+  "cases": 40,
+  "draft_faults": 20,
+  "posted_faults": 20,
+  "replays": 40,
+  "conflicts": 40,
+  "posted": 40,
+  "moves": 40,
+  "median_to_recovery_s": 0.6935
+}

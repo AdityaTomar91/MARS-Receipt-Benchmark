@@ -1,0 +1,24 @@
+"""Offline audit worker called by UiPath. No posting to a live service."""
+import json
+from pathlib import Path
+import sys
+from erp import run
+
+def audit(root):
+    if not __debug__:
+        raise RuntimeError("Run without -O")
+    summary={"sandbox":run(2)}
+    if (root/"ocr").is_dir() and (root/"layout").is_dir():
+        from evaluate import evaluate
+        summary["benchmark"]=evaluate(root)
+    return summary
+
+if __name__=="__main__":
+    root=Path(sys.argv[1]).resolve(strict=True)
+    if root.is_relative_to(Path(__file__).resolve().parent):
+        raise ValueError("Select a private directory outside the repository")
+    summary=audit(root)
+    target=root/"robot-audit.json"
+    temp=target.with_suffix(".tmp")
+    temp.write_text(json.dumps(summary,indent=2)+"\n")
+    temp.replace(target)

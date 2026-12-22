@@ -1,0 +1,46 @@
+# MARS Receipt Benchmark
+
+A reproducible audit of invoice and receipt total extraction, referral for manual review and serial retry handling. This repository contains code and aggregate counts only. It never posts extracted values to a live company.
+
+## What the experiment measures
+
+The source is [Cruz and Castelli (2022), Zenodo 6371710](https://doi.org/10.5281/zenodo.6371710), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This study normalizes annotations, derives OCR features and reports aggregate outcomes. Of 813 Portuguese invoices and receipts, 760 meet the total and seller-ID rules. There are 345 training, 196 calibration and 219 test documents from disjoint sets of 126, 51 and 76 recorded sellers. All pages, including those with no recognized candidate, count toward the workload.
+
+At the 109-page budget the OCR-confidence selector made 51 errors, a cue score made 52, a [frozen SROIE LayoutLMv3 checkpoint](https://huggingface.co/Tanishq71/sroie-layoutlmv3/tree/b7ddbc53b26884e32a803d7fc52525894e67102c) made 41 and the locally fitted model made 42. All methods share Portuguese [Tesseract](https://github.com/tesseract-ocr/tessdata_fast) candidates. The annotated value was present for only 111 of 219 test pages. The transfer model was trained elsewhere and has a different training budget. The seller bootstrap does not establish superiority. No method here is approved for unattended financial posting.
+
+See [the protocol](PROTOCOL.md), [document outcomes](results.json) and [Tryton results](erp.json). The comparison at the observed conformal workloads and the previous-file sensitivity analysis were added after the first scores and are exploratory. File order does not establish purchase order or time. The previous-file proxy is independent of the current annotation but may be related through seller. The separate gold-relative limits deliberately illustrate circular checks. Neither series uses real purchase orders.
+
+## Reproduce locally
+
+Use 64-bit Python 3.12 in a clean environment. The recorded run used Windows, Tesseract 5.5.4 and CPU inference. Tesseract development libraries and trained data may need separate installation on systems without tesserocr wheels. Keep the data directory private, separate from this checkout, and use a fresh directory when changing versions or settings. The archives contain personal and financial data. Fetching downloads about 920 MB, with additional disk space required for dependencies. Do not upload raw files, OCR caches or pilot logs.
+
+~~~text
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+python -m unittest -v
+python fetch.py ../mars-private
+python ocr.py ../mars-private --workers 2
+python layout.py ../mars-private --threads 3
+python evaluate.py ../mars-private ../mars-private/recomputed.json
+python erp.py ../mars-private/erp.json
+~~~
+
+On Unix use the environment's bin/activate script. The fetcher verifies SHA-256 hashes before use. The OCR and model stages skip cached pages. The model loads safetensors locally, uses the checkpoint tokenizer, resizes to 224 square pixels and converts historical LayerNorm parameter names before strict loading. Exact floats, runtime and OCR results can depend on the platform. For deterministic comparisons inspect counts first. No random initialization determines the fitted weights.
+
+## Interpreting the files
+
+* matched groups are requested percentages rounded down and capped at the number of pages with amount candidates. Errors count incorrect exact-cent numeric proposals. Full denotes the numeric proposal ranked with the outside option present. Observed renormalizes over numeric candidates alone. Margin subtracts the strongest alternative including the outside option. The rule and OCR selectors choose the same candidate and differ in ranking.
+* In split conformal evaluation the missing class is the target if OCR missed the total. Covered counts include that class. Only singleton numeric sets qualify for acceptance. Scores are calibrated without using test labels. The matched budgets use retrospective batch sorting and require no test-label threshold.
+* bootstrap contains 2,000 paired, seller-resampled percentile intervals at the half budget. Differences subtract the named method from full. The fitted parameters stay fixed.
+* timings_s.seconds measures the OCR call after resizing. timings_s.latency measures tokenization, preprocessing and model inference after image decoding. Timings are machine measurements with no interpretation as human labor.
+* scenarios assumes a review duration, wage, penalty per error and residual review error probability. Units are illustrative. Neither these costs nor human accuracy were measured.
+* erp.py uses the Tryton supplier-invoice module, Proteus and an in-memory SQLite test company. A serial reference lookup and amount check handle retries within a fixed supplier, currency and expense account. A draft or posted response is interrupted, then retried, replayed and challenged with a one-cent change. The wrapper performs duplicate detection. No concurrency, validated-only interruption, outage, restart durability or atomic exactly-once guarantee is tested. Never use the test setup on a configured ERP service.
+
+## UiPath
+
+Open uipath/project.json in UiPath Studio for Windows with System Activities 25.10.0. Supply three trusted absolute string paths as workflow inputs. Set in_PythonExe to the environment's Python executable, in_Repo to this folder containing robot.py, and in_Data to the external directory. Use a dedicated empty directory for a two-case sandbox smoke test. With both complete caches present the workflow also recomputes aggregate results. It returns out_Report, the path to robot-audit.json. The package is a local audit runner. The 40-case experiment is run separately with erp.py.
+
+## Optional human study
+
+After obtaining appropriate permission and consent, run python review.py ../mars-private --count 20 with a Tk-enabled Python. The reviewer enters the total without seeing the label or suggestions. The first run creates pilot.csv exclusively. It records elapsed seconds, exact agreement and absolute discrepancy in cents by trial. This measures blind transcription in a resized view. It cannot establish downstream correction expense. The public results contain no pilot observations.
