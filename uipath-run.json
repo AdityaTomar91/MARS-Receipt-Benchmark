@@ -1,0 +1,16 @@
+{
+  "package": "MARS_ResearchAudit.1.0.1.nupkg",
+  "exit_code": 0,
+  "sandbox": {
+    "cases": 2,
+    "draft_faults": 1,
+    "posted_faults": 1,
+    "replays": 2,
+    "conflicts": 2,
+    "posted": 2,
+    "moves": 2,
+    "median_to_recovery_s": 0.4826
+  },
+  "cached_benchmark_matches_results_json": true,
+  "source": "UiRobot local Windows package"
+}
