@@ -1,0 +1,19 @@
+# Prospective plan for the CORD comparison
+
+23 December 2026. This public Git commit is the time stamp. It is a prospective protocol for one new test set, not a registration of earlier MARS studies. CORD images and reference labels have not been downloaded or evaluated by this team for this study at the time the plan was written. We consulted repository metadata. We know the earlier Portuguese and SROIE findings, including the favorable PP-OCRv4 contrast on 219 Portuguese pages. The Portuguese expansion is underway.
+
+## One primary claim
+
+On the official CORD v2 test split, PP-OCRv4 with the fixed MARS v2 parser supplies the annotated total on at least ten percentage points more receipts than single-block English Tesseract with the same parser. This is a falsifiable finite-benchmark margin. It is not a claim about all merchants. Count a failure to return any OCR text as a miss. A failed dataset download is not a miss.
+
+* Use naver-clova-ix/cord-v2 revision 7f0115a4b758a71d6473b8d085751692da2fef98, test Parquet SHA-256 51c65f1788faff392abe2a0b55b023eb23e9be551c509138eaa3a832514224e7. Use all 100 records in storage order. Do not consult training or validation examples to tune the pipeline. The CORD-trained Donut model is excluded.
+* Reference is gt_parse.total.total_price. Accept a single dictionary or a singleton list, normalize Unicode NFKC, remove a leading Rp with optional period and surrounding whitespace and apply amounts2.amount. Exclude missing, multiple or unparseable targets, list counts and treat fewer than 80 usable references as inconclusive. Do not substitute cash, change, subtotal or another field. Compare exact hundredths after normalization. No adjudication or relabeling.
+* Use full image input with EXIF orientation corrected. PP-OCRv4 is the RapidOCR configuration in native2.py at v2.0.0. Tesseract is English with grey input, PSM SINGLE_BLOCK, cleared adaptive state and no thumbnail. Use native2.lines for both. Do not strip Rp from OCR tokens beyond the frozen parser. Use identical amounts2.candidates for both. Finalize and checksum predictions before joining with references. Do not alter the primary rule after reading references.
+* Report both recall values, paired gain and loss counts, difference and the observed margin decision. Report a two-sided exact McNemar test against equality and a 95% paired document percentile interval with 10,000 resamples (NumPy seed 10431) as sensitivity analyses only. Seller independence is unknown. Equality testing does not establish the ten-point margin. Do not select a different primary endpoint if the margin fails. Also report the result with missing labels counted as failures for both.
+* The CORD comparison is the only prospective endpoint. All other tests, including Portuguese reranking, modern parser ablations, other languages, seller calibration, nested selection, model comparisons and audits are exploratory. Model confidence and exact candidate presence are separate outcomes. No production transactions or human participation are planned.
+
+## Exploratory replication
+
+Use two seller-disjoint five-fold partitions of the 760 eligible Portuguese documents under v2 seeds 2601 and 2602. PP-OCRv4 is primary for the Portuguese analysis. Contrast Tesseract on the same pages. Preserve attainable prefixes, report the attainable fraction, distinguish normalized AURC from integrated generalized risk, and compare models at matched coverage. Use at least 1,000 paired seller draws for area differences and all components, distinguishing fixed-score and refitted intervals. Keep all single-page data private. Use a separate sealed sample for the later two-annotator process. No agreements, time measurements or participant conclusions without real independent observations.
+
+A subsequent correction must be recorded as an amendment without overwriting this version.
