@@ -1,0 +1,60 @@
+{
+  "rounds_per_condition": 250,
+  "engine": "PostgreSQL 16.4",
+  "lookup": {
+    "same": {
+      "inserted": 500,
+      "excess": 250,
+      "missing": 0
+    },
+    "amendment": {
+      "inserted": 500,
+      "excess": 250,
+      "missing": 0
+    },
+    "other_firm": {
+      "inserted": 500,
+      "excess": 0,
+      "missing": 0
+    }
+  },
+  "global_key": {
+    "same": {
+      "reconciled": 250,
+      "inserted": 250,
+      "excess": 0,
+      "missing": 0
+    },
+    "amendment": {
+      "conflict": 250,
+      "inserted": 250,
+      "excess": 0,
+      "missing": 0
+    },
+    "other_firm": {
+      "scope_collision": 250,
+      "inserted": 250,
+      "excess": 0,
+      "missing": 250
+    }
+  },
+  "scoped_key": {
+    "same": {
+      "inserted": 250,
+      "reconciled": 250,
+      "excess": 0,
+      "missing": 0
+    },
+    "amendment": {
+      "conflict": 250,
+      "inserted": 250,
+      "excess": 0,
+      "missing": 0
+    },
+    "other_firm": {
+      "inserted": 500,
+      "excess": 0,
+      "missing": 0
+    }
+  }
+}

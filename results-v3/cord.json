@@ -1,0 +1,22 @@
+{
+  "source": 100,
+  "eligible": 95,
+  "labels": {
+    "ok": 95,
+    "missing": 5
+  },
+  "exceptions": {},
+  "paddle": 90,
+  "prediction_seal": "7117f44eaaef81634a1d55eeca752283bd319a1e0c276435062d4d8a8232da81",
+  "tess": 43,
+  "gained": 48,
+  "lost": 1,
+  "delta": 0.49473684210526314,
+  "all_delta": 0.47,
+  "interval": [
+    0.3894736842105263,
+    0.6
+  ],
+  "p": 1.7763568394002505e-13,
+  "decision": "met"
+}

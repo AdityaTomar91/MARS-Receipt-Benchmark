@@ -1,0 +1,25 @@
+{
+  "n": 16,
+  "outcomes": {
+    "invalid": 15,
+    "supported_correct": 0,
+    "supported_wrong": 0,
+    "unsupported_correct": 0,
+    "unsupported_wrong": 1
+  },
+  "token": {
+    "scored": 16,
+    "mean_score": 0.5130822896627617,
+    "top_half_errors": 8,
+    "aurc_invalid_as_error": 1.0
+  },
+  "verbal": {
+    "scored": 0
+  },
+  "consistency": {
+    "scored": 1,
+    "mean_score": 0.0,
+    "top_half_errors": 8,
+    "aurc_invalid_as_error": 1.0
+  }
+}

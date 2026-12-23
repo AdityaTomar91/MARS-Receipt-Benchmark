@@ -1,0 +1,59 @@
+{
+  "portugal": {
+    "documents": 415,
+    "unidentified": 0,
+    "units": 127,
+    "training_pages": 345,
+    "calibration": 84,
+    "test": 43,
+    "history": [
+      {
+        "cut": 0.8,
+        "n": 45,
+        "errors": 2,
+        "p": 0.15904289168515406
+      }
+    ],
+    "threshold": null,
+    "accepted": 0,
+    "errors": 0
+  },
+  "sroie": {
+    "documents": 625,
+    "unidentified": 0,
+    "units": 234,
+    "training_pages": 345,
+    "calibration": 156,
+    "test": 78,
+    "history": [
+      {
+        "cut": 0.8,
+        "n": 51,
+        "errors": 7,
+        "p": 0.8670921089392117
+      }
+    ],
+    "threshold": null,
+    "accepted": 0,
+    "errors": 0
+  },
+  "japan": {
+    "documents": 143,
+    "unidentified": 0,
+    "units": 143,
+    "training_pages": 345,
+    "calibration": 95,
+    "test": 48,
+    "history": [
+      {
+        "cut": 0.8,
+        "n": 0,
+        "errors": 0,
+        "p": 1.0
+      }
+    ],
+    "threshold": null,
+    "accepted": 0,
+    "errors": 0
+  }
+}

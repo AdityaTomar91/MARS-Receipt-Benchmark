@@ -1,0 +1,11 @@
+{
+  "source": 144,
+  "eligible": 143,
+  "labels": {
+    "ok": 143,
+    "unparseable": 1
+  },
+  "exceptions": {},
+  "paddle": 17,
+  "prediction_seal": "21f9c4d2fa38029f9ae2c91ee9c854fa76e5fe212e105c13fa45b7779812e502"
+}

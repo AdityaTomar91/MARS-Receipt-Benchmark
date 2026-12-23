@@ -1,5 +1,15 @@
 # MARS Receipt Benchmark
 
+## Version 3
+
+The [dated CORD protocol](PLAN-v3.md) is the only prospective comparison. The fixed parser found the annotated total on 90 of 95 eligible test receipts with PP-OCRv4 and 43 with English Tesseract. Five of 100 receipts lacked the specified reference. The +49.5 percentage point difference met the ten-point margin. This measures presence anywhere in a list. Selecting the correct amount is a separate task.
+
+All other analyses are exploratory. On 760 Portuguese pages PP-OCRv4 supplied 695 totals and the older Tesseract pipeline supplied 429. At 380 decisions the choice model averaged seven and 116 errors, respectively, over two seller-disjoint five-fold repetitions. No threshold passed the [seller-level selective error test](results-v3/ltt.json) in Portugal, SROIE or Japan. Abstaining throughout leaves the conditional error undefined. The small generative panel produced no correct answers.
+
+See the [reproduction guide](REPRODUCE-v3.md), [aggregate results](results-v3/), [independent audit protocol](AUDIT-v3.md) and [unrun model protocols](MODELS-v3.md). Run `python check_public3.py` without training or downloading documents to check the released arithmetic. Individual scores and annotation materials stay outside this repository. [UiPath Robot](results-v3/worker.json) replayed 24,320 private decisions against 11,672 aggregate prefixes and checked two local Tryton invoices.
+
+The process-management experiment is separate. [Synchronized PostgreSQL clients](race3.py) test duplicate delivery, changed amounts and reference reuse across companies. In 250 two-company pairs, a global reference key suppressed 250 of 500 legitimate rows. A company-scoped key preserved all 500 under this identity contract. The fixtures are synthetic.
+
 ## Version 2
 
 Use [the v2 reproduction guide](REPRODUCE-v2.md), [analysis plan](PLAN-v2.md), [aggregate curves and results](results-v2/) and [persistent database controls](postgres.json) for the revised study. The pilot in [PILOT.md](PILOT.md) is proposed only. All v1 data below are retained for traceability. The filename proxy and simulated gold-relative limits have been retired as evidence.

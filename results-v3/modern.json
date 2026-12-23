@@ -1,0 +1,10 @@
+{
+  "n": 64,
+  "available": {
+    "ocr": 34,
+    "paddle": 54,
+    "pp5": 63
+  },
+  "gained": 9,
+  "lost": 0
+}

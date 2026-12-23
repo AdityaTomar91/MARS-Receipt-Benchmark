@@ -60,15 +60,15 @@ class Data:
         v=np.exp(np.clip(s,-50,50))
         denom=1+np.bincount(self.map,v,minlength=self.n)
         return v/denom[self.map],1/denom
-    def fit(self,weight,tree=True):
+    def fit(self,weight,tree=True,penalty=.0015,leaves=12):
         k=weight[self.map]
         def loss(w):
             s=self.X@w
             exp=np.exp(np.clip(s,-50,50))
             z=1+np.bincount(self.map,exp,minlength=self.n)
             y=self.Y*k
-            loss=(weight@np.log(z)-s@y)/weight.sum()+.0015*(w@w)
-            grad=(self.X.T@((exp/z[self.map]-self.Y)*k))/weight.sum()+.003*w
+            loss=(weight@np.log(z)-s@y)/weight.sum()+penalty*(w@w)
+            grad=(self.X.T@((exp/z[self.map]-self.Y)*k))/weight.sum()+2*penalty*w
             return loss,grad
         opt=minimize(loss,np.zeros(17),jac=True,method="L-BFGS-B",options={"maxiter":120,"ftol":1e-9})
         if not opt.success:raise ValueError(str(opt.message))
@@ -76,7 +76,7 @@ class Data:
         if not tree:return p,other
         good=k>0
         dataset=lgb.Dataset(self.X[good],label=self.Y[good],weight=k[good].astype(float))
-        model=lgb.train(dict(objective="binary",learning_rate=.08,num_leaves=12,
+        model=lgb.train(dict(objective="binary",learning_rate=.08,num_leaves=leaves,
                min_data_in_leaf=20,verbosity=-1,num_threads=1,seed=239,force_col_wise=True,
                deterministic=True),dataset,num_boost_round=50)
         return p,other,model.predict(self.X,num_threads=1)
