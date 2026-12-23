@@ -1,0 +1,30 @@
+{
+  "cases": 2000,
+  "seed": 29108,
+  "counts": [
+    427,
+    393,
+    397,
+    402,
+    381
+  ],
+  "forced_process_exits": 12,
+  "workers": 6,
+  "postgres": "PostgreSQL 16.4",
+  "blind": {
+    "records": 3619,
+    "posted": 2799,
+    "unique_posted_refs": 2000,
+    "duplicate_postings": 799,
+    "unresolved": 820,
+    "wrong_amount": 0
+  },
+  "keyed": {
+    "records": 2000,
+    "posted": 2000,
+    "unique_posted_refs": 2000,
+    "duplicate_postings": 0,
+    "unresolved": 0,
+    "wrong_amount": 0
+  }
+}

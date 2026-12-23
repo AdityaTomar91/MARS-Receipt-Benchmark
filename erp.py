@@ -37,9 +37,9 @@ def sandbox():
     def lookup(ref):
         return Invoice.find([("company","=",company.id),("party","=",party.id),
                              ("type","=","in"),("reference","=",ref)])
-    def submit(ref,cents,fail=""):
+    def submit(ref,cents,fail="",*,trial_blind=False):
         amount=Decimal(cents)/100
-        found=lookup(ref)
+        found=[] if trial_blind else lookup(ref)
         if len(found)>1:
             return "conflict"
         if found:
@@ -48,7 +48,7 @@ def sandbox():
                 return "conflict"
             if obj.state=="posted" and obj.move.state=="posted":
                 return "reconciled"
-            if obj.state!="draft":
+            if obj.state not in ("draft","validated"):
                 return "conflict"
         else:
             obj=Invoice()
@@ -65,7 +65,10 @@ def sandbox():
             obj.save()
         if fail=="draft":
             raise TimeoutError("injected")
-        obj.click("validate_invoice")
+        if obj.state=="draft":
+            obj.click("validate_invoice")
+        if fail=="validated":
+            raise TimeoutError("injected")
         obj.click("post")
         if fail=="posted":
             raise TimeoutError("injected")

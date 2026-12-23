@@ -1,0 +1,34 @@
+{
+  "blind": {
+    "draft": {
+      "posted": 12,
+      "excess": 0,
+      "unposted": 12,
+      "blocked": 0,
+      "missing": 0
+    },
+    "posted": {
+      "posted": 24,
+      "excess": 12,
+      "unposted": 0,
+      "blocked": 0,
+      "missing": 0
+    }
+  },
+  "lookup": {
+    "draft": {
+      "posted": 12,
+      "excess": 0,
+      "unposted": 0,
+      "blocked": 0,
+      "missing": 0
+    },
+    "posted": {
+      "posted": 12,
+      "excess": 0,
+      "unposted": 0,
+      "blocked": 0,
+      "missing": 0
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "holm": {
+    "parser": 0.2515,
+    "tree": 0.8775
+  },
+  "replay": {
+    "checked_prefixes": 5600,
+    "methods": 8,
+    "repeats": 2
+  },
+  "page": [
+    {
+      "accepted": 123,
+      "errors": 14,
+      "sellers": 253,
+      "fully_covered": 203,
+      "page_inclusion": 678
+    },
+    {
+      "accepted": 111,
+      "errors": 11,
+      "sellers": 253,
+      "fully_covered": 204,
+      "page_inclusion": 676
+    }
+  ],
+  "seller": [
+    {
+      "accepted": 53,
+      "errors": 2,
+      "sellers": 253,
+      "fully_covered": 233,
+      "page_inclusion": 733
+    },
+    {
+      "accepted": 59,
+      "errors": 2,
+      "sellers": 253,
+      "fully_covered": 234,
+      "page_inclusion": 731
+    }
+  ],
+  "penalty_per_unit_review_cost_q_zero": {
+    "rule": 2.0652173913043477,
+    "ocr": 1.8811881188118813,
+    "choice": 3.2758620689655173,
+    "tree": 3.3480176211453747,
+    "margin": 3.1275720164609053,
+    "numeric": 2.4437299035369775,
+    "layout_frozen": 2.96875,
+    "layout_head": 3.19327731092437
+  }
+}

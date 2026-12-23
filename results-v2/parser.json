@@ -1,0 +1,148 @@
+{
+  "eligible": {
+    "n": 760,
+    "old": 400,
+    "new": 429,
+    "only_new": 31,
+    "only_old": 2,
+    "p": 1.3085082173347473e-07,
+    "median_count": [
+      3.0,
+      9.5
+    ]
+  },
+  "invoice_cue": {
+    "n": 240,
+    "old": 158,
+    "new": 169,
+    "only_new": 11,
+    "only_old": 0,
+    "p": 0.0009765625,
+    "median_count": [
+      4.0,
+      12.5
+    ]
+  },
+  "original_test": {
+    "n": 219,
+    "old": 111,
+    "new": 116,
+    "only_new": 5,
+    "only_old": 0,
+    "p": 0.0625,
+    "median_count": [
+      2.0,
+      9.0
+    ]
+  },
+  "ambiguous": {
+    "n": 467,
+    "old": 206,
+    "new": 223,
+    "only_new": 18,
+    "only_old": 1,
+    "p": 7.62939453125e-05,
+    "median_count": [
+      2.0,
+      7.0
+    ]
+  },
+  "original_panel": {
+    "n": 64,
+    "old": 31,
+    "new": 34,
+    "only_new": 3,
+    "only_old": 0,
+    "p": 0.25,
+    "median_count": [
+      2.0,
+      9.5
+    ]
+  },
+  "receipt_cue": {
+    "n": 53,
+    "old": 36,
+    "new": 37,
+    "only_new": 2,
+    "only_old": 1,
+    "p": 1.0,
+    "median_count": [
+      3.0,
+      11.0
+    ]
+  },
+  "missing_id": {
+    "n": 50,
+    "old": 18,
+    "new": 21,
+    "only_new": 3,
+    "only_old": 0,
+    "p": 0.25,
+    "median_count": [
+      1.0,
+      4.0
+    ]
+  },
+  "including_missing": {
+    "n": 810,
+    "old": 418,
+    "new": 450,
+    "only_new": 34,
+    "only_old": 2,
+    "p": 1.941225491464138e-08,
+    "median_count": [
+      3.0,
+      9.0
+    ]
+  },
+  "tessfull": {
+    "n": 64,
+    "old": 25,
+    "new": 27,
+    "only_new": 2,
+    "only_old": 0,
+    "p": 0.5,
+    "median_count": [
+      1.0,
+      9.0
+    ]
+  },
+  "paddle": {
+    "n": 64,
+    "old": 53,
+    "new": 54,
+    "only_new": 1,
+    "only_old": 0,
+    "p": 1.0,
+    "median_count": [
+      5.0,
+      8.0
+    ]
+  },
+  "easyocr2": {
+    "n": 64,
+    "old": 44,
+    "new": 53,
+    "only_new": 9,
+    "only_old": 0,
+    "p": 0.00390625,
+    "median_count": [
+      3.0,
+      18.0
+    ]
+  },
+  "parser_cluster": {
+    "change": 0.0228310502283105,
+    "interval": [
+      0.0047169811320754715,
+      0.04191665056982807
+    ],
+    "sign_p": 0.12575
+  },
+  "power": {
+    "0.05": 18823,
+    "0.1": 37645,
+    "0.2": 75289,
+    "0.3": 112933
+  }
+}

@@ -11,6 +11,9 @@ def audit(root):
     if (root/"ocr").is_dir() and (root/"layout").is_dir():
         from evaluate import evaluate
         summary["benchmark"]=evaluate(root)
+    if (root/"scores-local.csv").is_file():
+        from finish2 import verify
+        summary["v2_replay"]=verify(root,Path(__file__).resolve().parent/"results-v2")
     return summary
 
 if __name__=="__main__":

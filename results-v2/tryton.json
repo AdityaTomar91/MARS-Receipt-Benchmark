@@ -1,0 +1,48 @@
+{
+  "blind": {
+    "validated": {
+      "erp_warning_or_block": 12,
+      "posted": 0,
+      "duplicate_posted": 0,
+      "unposted": 24,
+      "references_without_posting": 12
+    },
+    "posted": {
+      "erp_warning_or_block": 12,
+      "posted": 12,
+      "duplicate_posted": 0,
+      "unposted": 12,
+      "references_without_posting": 0
+    },
+    "draft": {
+      "erp_warning_or_block": 12,
+      "posted": 0,
+      "duplicate_posted": 0,
+      "unposted": 24,
+      "references_without_posting": 12
+    }
+  },
+  "lookup": {
+    "validated": {
+      "completed": 12,
+      "posted": 12,
+      "duplicate_posted": 0,
+      "unposted": 0,
+      "references_without_posting": 0
+    },
+    "posted": {
+      "completed": 12,
+      "posted": 12,
+      "duplicate_posted": 0,
+      "unposted": 0,
+      "references_without_posting": 0
+    },
+    "draft": {
+      "completed": 12,
+      "posted": 12,
+      "duplicate_posted": 0,
+      "unposted": 0,
+      "references_without_posting": 0
+    }
+  }
+}

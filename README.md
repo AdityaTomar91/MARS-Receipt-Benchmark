@@ -1,5 +1,19 @@
 # MARS Receipt Benchmark
 
+## Version 2
+
+Use [the v2 reproduction guide](REPRODUCE-v2.md), [analysis plan](PLAN-v2.md), [aggregate curves and results](results-v2/) and [persistent database controls](postgres.json) for the revised study. The pilot in [PILOT.md](PILOT.md) is proposed only. All v1 data below are retained for traceability. The filename proxy and simulated gold-relative limits have been retired as evidence.
+
+The decomposition separates the minimum error forced by the candidate lists, excess selection of pages without the correct value, and wrong choices when it is available. It applies to every attainable workload. On 760 documents in two five-fold partitions, mean risk at 50% coverage was 29.9% for LightGBM and 30.5% for the conditional choice model. A paired bootstrap with refitting did not resolve this small difference. The 2,000-case PostgreSQL control measures serial and concurrent replay in a local test database. It is separate from the Tryton ERP experiments.
+
+In a separate exploratory comparison, PP-OCRv4 supplied the correct value for 188 of 219 test pages, compared with 116 using the original Tesseract pipeline. Both used the expanded parser. On the 155 follow-up pages, the same choice model made 4 errors with PP-OCRv4 and 26 with Tesseract at a budget of 77 automatic decisions. The comparison includes all pages in the denominator. The accepted subsets can differ. See [transfer results](results-v2/transfer.json).
+
+[UiPath Robot](uipath/) ran the offline worker against cached decisions and two Tryton test invoices. Its [aggregate report](results-v2/worker.json) covers all 5,600 main curve points. Other ERP and database experiments ran separately.
+
+The [Odoo Community control](results-v2/odoo.json) used test bills on a separate PostgreSQL server. Blind replay after an assumed lost acknowledgement made 12 extra postings. Lookup completed all 24 interrupted requests once. In the [Tryton control](results-v2/tryton.json), similarity warnings stopped all 36 blind retries. The two controls use different ERP interfaces and interruption schedules.
+
+## Version 1
+
 A reproducible audit of invoice and receipt total extraction, referral for manual review and serial retry handling. This repository contains code and aggregate counts only. It never posts extracted values to a live company.
 
 ## What the experiment measures

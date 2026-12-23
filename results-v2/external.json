@@ -1,0 +1,28 @@
+{
+  "source": 626,
+  "excluded": 1,
+  "english_ocr": {
+    "n": 625,
+    "old": 495,
+    "new": 533,
+    "only_new": 38,
+    "only_old": 0,
+    "p": 7.275957614183426e-12,
+    "median_count": [
+      6.0,
+      13.0
+    ]
+  },
+  "transcribed_boxes": {
+    "n": 625,
+    "old": 589,
+    "new": 625,
+    "only_new": 36,
+    "only_old": 0,
+    "p": 2.9103830456733704e-11,
+    "median_count": [
+      7.0,
+      13.0
+    ]
+  }
+}

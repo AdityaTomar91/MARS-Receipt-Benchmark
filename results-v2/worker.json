@@ -1,0 +1,23 @@
+{
+  "launcher": "UiPath Robot",
+  "workflow": "MARS_ResearchAudit 1.0.1",
+  "sandbox": {
+    "cases": 2,
+    "draft_faults": 1,
+    "posted_faults": 1,
+    "replays": 2,
+    "conflicts": 2,
+    "posted": 2,
+    "moves": 2
+  },
+  "v2_replay": {
+    "checked_prefixes": 5600,
+    "methods": 8,
+    "repeats": 2
+  },
+  "runs_checked": 2,
+  "median_to_recovery_s_by_run": [
+    1.0139,
+    1.4679
+  ]
+}

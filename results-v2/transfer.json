@@ -1,0 +1,480 @@
+{
+  "ocr": {
+    "n": 64,
+    "feasible": 59,
+    "available": 34,
+    "gained": 0,
+    "lost": 0,
+    "seller_count": 34,
+    "change": 0.0,
+    "paired_interval": [
+      0.0,
+      0.0
+    ],
+    "choice": {
+      "accepted": 32,
+      "errors": 11,
+      "missing": 5,
+      "wrong_choice": 6,
+      "aurc": 0.31410066093435424,
+      "seller_interval": [
+        0.09523809523809523,
+        0.6046511627906976
+      ],
+      "accepted_sellers": 19
+    },
+    "tree": {
+      "accepted": 32,
+      "errors": 13,
+      "missing": 6,
+      "wrong_choice": 7,
+      "aurc": 0.3699999607319182,
+      "seller_interval": [
+        0.16,
+        0.6176470588235294
+      ],
+      "accepted_sellers": 22
+    },
+    "ocr": {
+      "accepted": 32,
+      "errors": 18,
+      "missing": 9,
+      "wrong_choice": 9,
+      "aurc": 0.644478928198478,
+      "seller_interval": [
+        0.2692307692307692,
+        0.7906976744186046
+      ],
+      "accepted_sellers": 20
+    }
+  },
+  "tessfull": {
+    "n": 64,
+    "feasible": 62,
+    "available": 27,
+    "gained": 4,
+    "lost": 11,
+    "seller_count": 34,
+    "change": -0.109375,
+    "paired_interval": [
+      -0.2400185185185185,
+      -0.014275793650793794
+    ],
+    "choice": {
+      "accepted": 32,
+      "errors": 17,
+      "missing": 11,
+      "wrong_choice": 6,
+      "aurc": 0.478549136051735,
+      "seller_interval": [
+        0.28,
+        0.7560975609756098
+      ],
+      "accepted_sellers": 21,
+      "risk_change_interval": [
+        0.026315789473684237,
+        0.38461538461538464
+      ]
+    },
+    "tree": {
+      "accepted": 32,
+      "errors": 17,
+      "missing": 10,
+      "wrong_choice": 7,
+      "aurc": 0.49090059123950036,
+      "seller_interval": [
+        0.3199545454545455,
+        0.7435897435897436
+      ],
+      "accepted_sellers": 20,
+      "risk_change_interval": [
+        -0.04878048780487809,
+        0.35714285714285715
+      ]
+    },
+    "ocr": {
+      "accepted": 32,
+      "errors": 19,
+      "missing": 13,
+      "wrong_choice": 6,
+      "aurc": 0.6234394811803781,
+      "seller_interval": [
+        0.3448275862068966,
+        0.8
+      ],
+      "accepted_sellers": 18,
+      "risk_change_interval": [
+        -0.1428571428571428,
+        0.2666666666666666
+      ]
+    }
+  },
+  "paddle": {
+    "n": 64,
+    "feasible": 64,
+    "available": 54,
+    "gained": 23,
+    "lost": 3,
+    "seller_count": 34,
+    "change": 0.3125,
+    "paired_interval": [
+      0.07243788819875778,
+      0.5217391304347826
+    ],
+    "choice": {
+      "accepted": 32,
+      "errors": 0,
+      "missing": 0,
+      "wrong_choice": 0,
+      "aurc": 0.031448379974340045,
+      "seller_interval": [
+        0.0,
+        0.11436974789915844
+      ],
+      "accepted_sellers": 21,
+      "risk_change_interval": [
+        -0.6001162790697674,
+        -0.06666666666666667
+      ]
+    },
+    "tree": {
+      "accepted": 32,
+      "errors": 0,
+      "missing": 0,
+      "wrong_choice": 0,
+      "aurc": 0.025429273513531202,
+      "seller_interval": [
+        0.0,
+        0.06666666666666667
+      ],
+      "accepted_sellers": 20,
+      "risk_change_interval": [
+        -0.6176470588235294,
+        -0.14285714285714285
+      ]
+    },
+    "ocr": {
+      "accepted": 32,
+      "errors": 4,
+      "missing": 3,
+      "wrong_choice": 1,
+      "aurc": 0.14544425781647088,
+      "seller_interval": [
+        0.0,
+        0.3333333333333333
+      ],
+      "accepted_sellers": 23,
+      "risk_change_interval": [
+        -0.658562532433835,
+        -0.16666666666666669
+      ]
+    }
+  },
+  "easyocr2": {
+    "n": 64,
+    "feasible": 64,
+    "available": 53,
+    "gained": 23,
+    "lost": 4,
+    "seller_count": 34,
+    "change": 0.296875,
+    "paired_interval": [
+      0.06974739374498798,
+      0.4477650808457711
+    ],
+    "choice": {
+      "accepted": 32,
+      "errors": 2,
+      "missing": 1,
+      "wrong_choice": 1,
+      "aurc": 0.08385383305046239,
+      "seller_interval": [
+        0.0,
+        0.15625
+      ],
+      "accepted_sellers": 21,
+      "risk_change_interval": [
+        -0.5250328947368421,
+        0.0
+      ]
+    },
+    "tree": {
+      "accepted": 32,
+      "errors": 6,
+      "missing": 1,
+      "wrong_choice": 5,
+      "aurc": 0.1991901019767321,
+      "seller_interval": [
+        0.038461538461538464,
+        0.3333333333333333
+      ],
+      "accepted_sellers": 20,
+      "risk_change_interval": [
+        -0.40476190476190477,
+        0.03448275862068967
+      ]
+    },
+    "ocr": {
+      "accepted": 32,
+      "errors": 16,
+      "missing": 5,
+      "wrong_choice": 11,
+      "aurc": 0.5131467670376006,
+      "seller_interval": [
+        0.2727272727272727,
+        0.696969696969697
+      ],
+      "accepted_sellers": 22,
+      "risk_change_interval": [
+        -0.37142857142857144,
+        0.2272727272727273
+      ]
+    }
+  },
+  "english": {
+    "n": 625,
+    "feasible": 618,
+    "available": 533,
+    "choice": {
+      "accepted": 312,
+      "errors": 61,
+      "missing": 17,
+      "wrong_choice": 44,
+      "aurc": 0.21322371758914885
+    },
+    "tree": {
+      "accepted": 312,
+      "errors": 81,
+      "missing": 13,
+      "wrong_choice": 68,
+      "aurc": 0.2608910780399372
+    },
+    "ocr": {
+      "accepted": 312,
+      "errors": 149,
+      "missing": 27,
+      "wrong_choice": 122,
+      "aurc": 0.4931536975914254
+    }
+  },
+  "ocr_remaining": {
+    "n": 155,
+    "feasible": 142,
+    "available": 82,
+    "gained": 0,
+    "lost": 0,
+    "seller_count": 63,
+    "change": 0.0,
+    "paired_interval": [
+      0.0,
+      0.0
+    ],
+    "choice": {
+      "accepted": 77,
+      "errors": 26,
+      "missing": 14,
+      "wrong_choice": 12,
+      "aurc": 0.2929543927177754,
+      "seller_interval": [
+        0.16666666666666666,
+        0.5402562480227773
+      ],
+      "accepted_sellers": 40
+    },
+    "tree": {
+      "accepted": 77,
+      "errors": 24,
+      "missing": 15,
+      "wrong_choice": 9,
+      "aurc": 0.2907929035945767,
+      "seller_interval": [
+        0.11319993913572733,
+        0.5
+      ],
+      "accepted_sellers": 40
+    },
+    "ocr": {
+      "accepted": 77,
+      "errors": 47,
+      "missing": 26,
+      "wrong_choice": 21,
+      "aurc": 0.6114973612697412,
+      "seller_interval": [
+        0.3559322033898305,
+        0.7818379446640313
+      ],
+      "accepted_sellers": 37
+    }
+  },
+  "paddle_remaining": {
+    "n": 155,
+    "feasible": 155,
+    "available": 134,
+    "gained": 62,
+    "lost": 10,
+    "seller_count": 63,
+    "change": 0.33548387096774196,
+    "paired_interval": [
+      0.1084014629948365,
+      0.5206294085729787
+    ],
+    "choice": {
+      "accepted": 77,
+      "errors": 4,
+      "missing": 0,
+      "wrong_choice": 4,
+      "aurc": 0.0790948367535453,
+      "seller_interval": [
+        0.0,
+        0.16471444888635053
+      ],
+      "accepted_sellers": 37,
+      "risk_change_interval": [
+        -0.5287383952254642,
+        -0.06450578990901588
+      ]
+    },
+    "tree": {
+      "accepted": 77,
+      "errors": 4,
+      "missing": 0,
+      "wrong_choice": 4,
+      "aurc": 0.08312895626613688,
+      "seller_interval": [
+        0.0,
+        0.1383019639934533
+      ],
+      "accepted_sellers": 34,
+      "risk_change_interval": [
+        -0.48054353054353055,
+        -0.03331967213114773
+      ]
+    },
+    "ocr": {
+      "accepted": 77,
+      "errors": 20,
+      "missing": 9,
+      "wrong_choice": 11,
+      "aurc": 0.23805692217564148,
+      "seller_interval": [
+        0.09433962264150944,
+        0.45162395050817483
+      ],
+      "accepted_sellers": 43,
+      "risk_change_interval": [
+        -0.5555555555555556,
+        -0.1076923076923077
+      ]
+    }
+  },
+  "ocr_all": {
+    "n": 219,
+    "feasible": 201,
+    "available": 116,
+    "gained": 0,
+    "lost": 0,
+    "seller_count": 76,
+    "change": 0.0,
+    "paired_interval": [
+      0.0,
+      0.0
+    ],
+    "choice": {
+      "accepted": 109,
+      "errors": 38,
+      "missing": 19,
+      "wrong_choice": 19,
+      "aurc": 0.29745301389175927,
+      "seller_interval": [
+        0.16853932584269662,
+        0.5454736440030554
+      ],
+      "accepted_sellers": 48
+    },
+    "tree": {
+      "accepted": 109,
+      "errors": 37,
+      "missing": 21,
+      "wrong_choice": 16,
+      "aurc": 0.313822435519955,
+      "seller_interval": [
+        0.16249155405405405,
+        0.515874279648165
+      ],
+      "accepted_sellers": 50
+    },
+    "ocr": {
+      "accepted": 109,
+      "errors": 64,
+      "missing": 35,
+      "wrong_choice": 29,
+      "aurc": 0.6186657776427672,
+      "seller_interval": [
+        0.3544110836677987,
+        0.7516802322814032
+      ],
+      "accepted_sellers": 48
+    }
+  },
+  "paddle_all": {
+    "n": 219,
+    "feasible": 219,
+    "available": 188,
+    "gained": 85,
+    "lost": 13,
+    "seller_count": 76,
+    "change": 0.3287671232876712,
+    "paired_interval": [
+      0.10175063326766114,
+      0.5147119894469414
+    ],
+    "choice": {
+      "accepted": 109,
+      "errors": 3,
+      "missing": 0,
+      "wrong_choice": 3,
+      "aurc": 0.06561508078582771,
+      "seller_interval": [
+        0.0,
+        0.14504469237293655
+      ],
+      "accepted_sellers": 46,
+      "risk_change_interval": [
+        -0.5345944706498952,
+        -0.07058823529411765
+      ]
+    },
+    "tree": {
+      "accepted": 109,
+      "errors": 4,
+      "missing": 0,
+      "wrong_choice": 4,
+      "aurc": 0.06678790194390175,
+      "seller_interval": [
+        0.0,
+        0.10569105691056911
+      ],
+      "accepted_sellers": 43,
+      "risk_change_interval": [
+        -0.5,
+        -0.09523809523809523
+      ]
+    },
+    "ocr": {
+      "accepted": 109,
+      "errors": 24,
+      "missing": 12,
+      "wrong_choice": 12,
+      "aurc": 0.21393451416191178,
+      "seller_interval": [
+        0.07692307692307693,
+        0.40984657419083637
+      ],
+      "accepted_sellers": 56,
+      "risk_change_interval": [
+        -0.5597160474224621,
+        -0.13698269646719544
+      ]
+    }
+  }
+}
