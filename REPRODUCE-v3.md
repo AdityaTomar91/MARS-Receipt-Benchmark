@@ -35,6 +35,10 @@ When resuming, use exactly the same input hashes, versions, code and options. A 
 5. The generation files separate unsupported answers from wrong ones. An unavailable confidence signal has no curve. Intervals in areas-smol.json are especially fragile on this small panel. See MODELS-v3.md for pending comparisons. The audit tool creates blank packets only. See AUDIT-v3.md for reader procedures.
 6. The private scores-v3.csv has a stable ordinal, OCR engine, method, repeat, confidence, error and availability. A blank score and error mean no proposal. `python verify3.py ../private-v3 ../recomputed-v3` checks the private rows against every public prefix and both area totals. Never add this CSV, per-case caches, seals, images, audit packets or reviewer files to Git.
 
+## Language sensitivity
+
+The Portuguese total comes from the source annotations. No manual translation or independently validated semantic labels are assumed. The post hoc language3.py diagnostic disables feature columns 6 through 11 inclusive and retrains the choice model within the original nested partitions. It retains the numeric parser and its currency syntax. The observed increase from 7 to 23 errors per 380 accepted pages measures six features together. The identity of accepted pages can differ between rankings. See results-v3/language.json.
+
 ## Process experiments
 
 race3.py forces two empty scoped reads before either insert, then records inserted, reconciled, conflict and scope-collision outcomes. Requests with distinct companies are independent by construction. The outputs count records, not payments. Compare results-v3/race.json. The optional systems run also recreates postgres.json and results-v2/tryton.json. The previous Odoo environment and UiPath launcher require separate applications. See the [v2 guide](REPRODUCE-v2.md) and [workflow](uipath/). These integration checks are separate from the concurrency run. The local UiPath worker checks v3 curves when the private score table is present.

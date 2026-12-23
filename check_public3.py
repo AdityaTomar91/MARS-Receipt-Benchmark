@@ -56,6 +56,12 @@ def run(d):
                 diff=q['estimates'][m+'-choice']
                 intervals(diff)
                 for k,v in diff.items():equal(v[0],est[k][0]-q['estimates']['choice'][k][0])
+    language=read(d/'language.json')
+    pp=read(d/'paddle-cv.json')['estimates']['choice']
+    for key in ('original','without_six_cues','difference'):intervals(language[key])
+    for metric,v in language['original'].items():
+        equal(v[0],pp[metric][0])
+        equal(language['difference'][metric][0],language['without_six_cues'][metric][0]-v[0])
     delta=read(d/'engine-contrast.json')
     k=min(map(len,common));check(k==delta['common_k'],'Common endpoint')
     intervals(delta['paddle_minus_tesseract'])

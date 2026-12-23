@@ -27,6 +27,7 @@ def main():
     go("modern3",root,out)
     for e in ("ocr","paddle"):go("encode2",root,e)
     go("study3",root,out)
+    go("language3",root,out/"language.json")
     go("refit3",root,out,1000)
     go("risk3",root,out)
     go("vision3",root,out,"smol")
