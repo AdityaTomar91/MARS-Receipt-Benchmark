@@ -1,0 +1,380 @@
+[
+  {
+    "engine": "paddle",
+    "comparator": "adapted",
+    "metric": "aurc",
+    "raw": 0.25287356321839083,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "adapted",
+    "metric": "augrc",
+    "raw": 0.3498250874562719,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "adapted",
+    "metric": "half",
+    "raw": 0.041979010494752625,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "frozen",
+    "metric": "aurc",
+    "raw": 0.047476261869065464,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "frozen",
+    "metric": "augrc",
+    "raw": 0.046476761619190406,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "frozen",
+    "metric": "half",
+    "raw": 0.005497251374312844,
+    "holm": 0.2143928035982009
+  },
+  {
+    "engine": "paddle",
+    "comparator": "rule",
+    "metric": "aurc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "paddle",
+    "comparator": "rule",
+    "metric": "augrc",
+    "raw": 0.0014992503748125937,
+    "holm": 0.06146926536731634
+  },
+  {
+    "engine": "paddle",
+    "comparator": "rule",
+    "metric": "half",
+    "raw": 0.004497751124437781,
+    "holm": 0.17991004497751123
+  },
+  {
+    "engine": "paddle",
+    "comparator": "ocr",
+    "metric": "aurc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "paddle",
+    "comparator": "ocr",
+    "metric": "augrc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "paddle",
+    "comparator": "ocr",
+    "metric": "half",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "paddle",
+    "comparator": "tree",
+    "metric": "aurc",
+    "raw": 0.36231884057971014,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "tree",
+    "metric": "augrc",
+    "raw": 0.47626186906546725,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "tree",
+    "metric": "half",
+    "raw": 0.05997001499250375,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "lex",
+    "metric": "aurc",
+    "raw": 0.32983508245877063,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "lex",
+    "metric": "augrc",
+    "raw": 0.2658670664667666,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "lex",
+    "metric": "half",
+    "raw": 0.48075962018990503,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "stripped",
+    "metric": "aurc",
+    "raw": 0.013993003498250875,
+    "holm": 0.5037481259370316
+  },
+  {
+    "engine": "paddle",
+    "comparator": "stripped",
+    "metric": "augrc",
+    "raw": 0.012993503248375811,
+    "holm": 0.48075962018990503
+  },
+  {
+    "engine": "paddle",
+    "comparator": "stripped",
+    "metric": "half",
+    "raw": 0.011494252873563218,
+    "holm": 0.4367816091954023
+  },
+  {
+    "engine": "paddle",
+    "comparator": "margin",
+    "metric": "aurc",
+    "raw": 0.5052473763118441,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "margin",
+    "metric": "augrc",
+    "raw": 0.7841079460269865,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "margin",
+    "metric": "half",
+    "raw": 1.0,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "numeric",
+    "metric": "aurc",
+    "raw": 0.04447776111944028,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "numeric",
+    "metric": "augrc",
+    "raw": 0.11044477761119441,
+    "holm": 1.0
+  },
+  {
+    "engine": "paddle",
+    "comparator": "numeric",
+    "metric": "half",
+    "raw": 0.11294352823588207,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "adapted",
+    "metric": "aurc",
+    "raw": 0.10294852573713144,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "adapted",
+    "metric": "augrc",
+    "raw": 0.42128935532233885,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "adapted",
+    "metric": "half",
+    "raw": 0.591704147926037,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "frozen",
+    "metric": "aurc",
+    "raw": 0.07296351824087956,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "frozen",
+    "metric": "augrc",
+    "raw": 0.09795102448775612,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "frozen",
+    "metric": "half",
+    "raw": 0.24037981009495252,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "rule",
+    "metric": "aurc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "rule",
+    "metric": "augrc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "rule",
+    "metric": "half",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "ocr",
+    "metric": "aurc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "ocr",
+    "metric": "augrc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "ocr",
+    "metric": "half",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "tree",
+    "metric": "aurc",
+    "raw": 0.26636681659170414,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "tree",
+    "metric": "augrc",
+    "raw": 0.8750624687656172,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "tree",
+    "metric": "half",
+    "raw": 0.9675162418790605,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "lex",
+    "metric": "aurc",
+    "raw": 0.19540229885057472,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "lex",
+    "metric": "augrc",
+    "raw": 0.09945027486256872,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "lex",
+    "metric": "half",
+    "raw": 0.11094452773613193,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "stripped",
+    "metric": "aurc",
+    "raw": 0.022988505747126436,
+    "holm": 0.7816091954022988
+  },
+  {
+    "engine": "ocr",
+    "comparator": "stripped",
+    "metric": "augrc",
+    "raw": 0.014992503748125937,
+    "holm": 0.5247376311844077
+  },
+  {
+    "engine": "ocr",
+    "comparator": "stripped",
+    "metric": "half",
+    "raw": 0.11044477761119441,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "margin",
+    "metric": "aurc",
+    "raw": 0.047476261869065464,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "margin",
+    "metric": "augrc",
+    "raw": 0.0239880059970015,
+    "holm": 0.7916041979010494
+  },
+  {
+    "engine": "ocr",
+    "comparator": "margin",
+    "metric": "half",
+    "raw": 0.3103448275862069,
+    "holm": 1.0
+  },
+  {
+    "engine": "ocr",
+    "comparator": "numeric",
+    "metric": "aurc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "numeric",
+    "metric": "augrc",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  },
+  {
+    "engine": "ocr",
+    "comparator": "numeric",
+    "metric": "half",
+    "raw": 0.0004997501249375312,
+    "holm": 0.026986506746626684
+  }
+]

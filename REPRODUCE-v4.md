@@ -1,0 +1,38 @@
+# Reproducing version 4
+
+## What this release measures
+
+The document study separates missing candidates required by the workload, avoidable inclusion of pages without the target, and choosing a wrong amount from a list that contains the target. The independent unit for the statistical risk test is the seller. The signal for that test comes from a separate fixed fit. It does not inherit the error rate of the nested ranking benchmark.
+
+The public package contains code and aggregates. Per-page decisions, recognized text, images, seller identities, amounts, manuscripts and archival drafts stay local. The original distribution terms apply to each dataset and model. No paid service, model API or document upload is used.
+
+## Offline checks
+
+Run `python check4.py` from the checkout using Python 3.12. It checks additive estimates, the closed form for the partial AUGRC floor, all pairs of ten policies in each engine, monotonic shortlist recall, Holm corrections, calibration counts, localization outcomes and simulated controls. The script uses the standard library and requires no raw documents. It cannot reproduce inference or validate individual predictions without the underlying data. The v3 code and aggregate audit remain available separately.
+
+## CPU reproduction
+
+Use a new 64-bit CPython 3.12.16 environment on Windows. Install the pinned runtime with `python -m pip install --no-deps -r requirements-v4.txt`. The list includes a headless cv2 wheel shared by EasyOCR and RapidOCR. The latter names the GUI distribution in its metadata. The runtime uses one provider for cv2. See requirements-v3.txt for the base pins. Run `python -m unittest discover -v` for unit and release checks.
+
+The following single command runs the complete study after that installation.
+
+~~~text
+python reproduce4.py ../private-v4 ../aggregates-v4
+~~~
+
+Use two dedicated, nonoverlapping directories outside the repository. Retrieval requires internet access, several GB of downloads and sufficient space for local OCR and feature caches. Inference runs on the local CPU. A complete run can take hours. The reference run reused the pinned v3 caches and ran independent stages concurrently. The serial driver calls the same stages. For a fresh study, always use new paths when code, weights or settings change. Resumption assumes identical inputs and settings.
+
+The v3 stages produce both of the frozen representation caches and the earlier head fits used by the expanded study. The tree-versus-choice refit control is the fixed-setting estimate in results-v3/refit.json. The new refits use the same 1,000 seller draws, grouping rule and 0.0015 penalty. These fixed-setting controls do not repeat model selection within every bootstrap sample.
+
+## Experimental records
+
+* **Portuguese documents.** The [Cruz and Castelli dataset](https://doi.org/10.5281/zenodo.6371710) is distributed under CC BY 4.0. We normalize its numeric labels and derive grouped evaluations. The two historical five-fold partitions use seeds 2601 and 2602. Each outer training set has three inner seller folds. models4.py searches six penalties and six leaf counts. The classifier-only LayoutLMv3 diagnostic uses the earlier two-rate adaptation. Its encoder remains frozen. No SROIE checkpoint is evaluated as a reserved SROIE predictor.
+* **Vocabulary.** The learned representation uses letter-only terms on the lines of numeric proposals. Fitting examples exclude all occurrences from their own seller when computing token associations. A held-out seller contributes no counts. Terms with fewer than three training occurrences contribute no evidence. The feature study is exploratory. It does not validate Portuguese semantics.
+* **External corpora.** [SROIE](https://huggingface.co/datasets/rth/sroie-2019-v2) uses complete 626/347 shards. Commit a515a71 fixed the new SROIE test measurement locally before retrieval. The test was not used to select settings. We previously used another training distribution. Checksums protect the saved OCR outputs. Seven test images matched a training image by grayscale pixel digest. The original endpoint includes them. An extra post hoc ranking omits them from the test split. This is a local dated specification and offers no independent timestamp or evidence of pretraining exclusion.
+* **CORD.** All 1,000 records in [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) enter the transcription diagnostic before reference exclusions. Using supplied word geometry and transcriptions isolates downstream behavior, with potential bias from annotation selection. Only the official 100-page test includes the full image engine comparison. The [earlier dated plan](PLAN-v3.md) covered the original two-engine candidate test. Additional variants, line localization and chance controls are exploratory. An exact number is credited locally only when its span center is within a non-key word box annotated as total.total_price. Permuting another page's target preserves the empirical distribution of list sizes. Uniform sampling draws distinct values from the union of reference and proposed values for that engine.
+* **Additional transfer.** The first Japanese receipt shard of [JaWildText](https://huggingface.co/datasets/llm-jp/jawildtext) uses PP-OCRv4 and unchanged parsing. The v3 Japanese parser changes and the 64-page PP-OCRv5 comparison are post hoc. The latter can have zero-width bootstrap intervals. Neither determined the locked test. No other commercial or large-model result is implied.
+* **Uncertainty.** Each triple is point estimate, lower and upper 95% seller percentile endpoints. The two area metrics and half-budget risk are in fractional units. Arrays named comparator-choice subtract the ordinary choice model. stat4.py pairs all draws and computes strict ranking reversals. Ties use tolerance 1e-10. A centered two-sided bootstrap test with plus-one correction precedes Holm adjustment over 54 tests. The 1,000 paired refits are a separate fixed-setting sensitivity. simulation4.py checks empirical coverage in 500 synthetic studies with four identical pages per seller, each using 1,000 draws. Some components under-cover.
+* **Seller risk.** risk4.py considers a seller sampled uniformly followed by one of its pages drawn uniformly. It uses all within-seller information. A fixed sequence tests cutoffs 0.9 down to 0.0. The rule uses the mean of two products at betting fractions 1 and 0.8, with evidence threshold 20. Conditional error is undefined when nothing is accepted. The primary assignment uses seed 41207. The 500 repeat splits use 41208. These allocations overlap, so counting violations on small held-out samples does not estimate the probability of a false population certificate. The test assumes a fixed predictor and independent, identically distributed seller units. The target levels are reported separately. Transferred grouping by normalized company or store name is approximate. control4.py and risk4.py supply power and stress simulations with explicitly synthetic populations.
+* **Local replay.** The single command ends with `python verify4.py ../private-v4 ../aggregates-v4`. It recomputes both areas and half-budget decompositions for all policies from v4-private-scores.csv. The checks do not reconstruct a monetary amount. The UiPath worker runs this additional audit against the release summaries if the v4 private score file exists. It requires a compatible local Robot and the earlier Tryton environment described in the workflow guide. The core research does not require UiPath.
+
+Use sources only under their respective terms. Do not commit private caches, scores, human rating forms, machine logs or credentials.

@@ -1,0 +1,81 @@
+{
+  "train": {
+    "n": 773,
+    "available": 773,
+    "feasible": 773,
+    "estimates": {
+      "aurc_risk": 0.026217545724651375,
+      "aurc_floor": 0.0,
+      "aurc_selection": 0.0,
+      "aurc_choice": 0.026217545724651375,
+      "augrc_risk": 0.02067096325031923,
+      "augrc_floor": 0.0,
+      "augrc_selection": 0.0,
+      "augrc_choice": 0.02067096325031923,
+      "half_risk": 0.018134715025906734,
+      "half_floor": 0.0,
+      "half_selection": 0.0,
+      "half_choice": 0.018134715025906734
+    },
+    "source": 800
+  },
+  "validation": {
+    "n": 98,
+    "available": 98,
+    "feasible": 98,
+    "estimates": {
+      "aurc_risk": 0.017824773957939244,
+      "aurc_floor": 0.0,
+      "aurc_selection": 0.0,
+      "aurc_choice": 0.017824773957939244,
+      "augrc_risk": 0.01306747188671387,
+      "augrc_floor": 0.0,
+      "augrc_selection": 0.0,
+      "augrc_choice": 0.01306747188671387,
+      "half_risk": 0.04081632653061224,
+      "half_floor": 0.0,
+      "half_selection": 0.0,
+      "half_choice": 0.04081632653061224
+    },
+    "source": 100
+  },
+  "test": {
+    "n": 95,
+    "available": 95,
+    "feasible": 95,
+    "estimates": {
+      "aurc_risk": 0.023812563933069145,
+      "aurc_floor": 0.0,
+      "aurc_selection": 0.0,
+      "aurc_choice": 0.023812563933069145,
+      "augrc_risk": 0.017617728531855954,
+      "augrc_floor": 0.0,
+      "augrc_selection": 0.0,
+      "augrc_choice": 0.017617728531855954,
+      "half_risk": 0.02127659574468085,
+      "half_floor": 0.0,
+      "half_selection": 0.0,
+      "half_choice": 0.02127659574468085
+    },
+    "source": 100
+  },
+  "all": {
+    "n": 966,
+    "available": 966,
+    "feasible": 966,
+    "estimates": {
+      "aurc_risk": 0.02497431787317172,
+      "aurc_floor": 0.0,
+      "aurc_selection": 0.0,
+      "aurc_choice": 0.02497431787317172,
+      "augrc_risk": 0.019503705704083777,
+      "augrc_floor": 0.0,
+      "augrc_selection": 0.0,
+      "augrc_choice": 0.019503705704083777,
+      "half_risk": 0.020703933747412008,
+      "half_floor": 0.0,
+      "half_selection": 0.0,
+      "half_choice": 0.020703933747412008
+    }
+  }
+}

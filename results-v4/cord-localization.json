@@ -1,0 +1,91 @@
+{
+  "missing_boxes": 0,
+  "engines": {
+    "paddle": {
+      "pages": 95,
+      "any": 90,
+      "localized": 82,
+      "median_list": 5.0,
+      "permuted_target": 0.022732362821948487,
+      "pool": 311,
+      "uniform_list": 0.01881875105770858
+    },
+    "tess": {
+      "pages": 95,
+      "any": 43,
+      "localized": 37,
+      "median_list": 5.0,
+      "permuted_target": 0.01366181410974244,
+      "pool": 271,
+      "uniform_list": 0.019382404350359293
+    },
+    "auto": {
+      "pages": 95,
+      "any": 25,
+      "localized": 22,
+      "median_list": 1.0,
+      "permuted_target": 0.009406494960806271,
+      "pool": 194,
+      "uniform_list": 0.01410743353228432
+    },
+    "sparse": {
+      "pages": 95,
+      "any": 40,
+      "localized": 33,
+      "median_list": 4.0,
+      "permuted_target": 0.013885778275475923,
+      "pool": 300,
+      "uniform_list": 0.017789473684210525
+    },
+    "up": {
+      "pages": 95,
+      "any": 41,
+      "localized": 34,
+      "median_list": 5.0,
+      "permuted_target": 0.013997760358342666,
+      "pool": 269,
+      "uniform_list": 0.020348268440618274
+    },
+    "otsu": {
+      "pages": 95,
+      "any": 37,
+      "localized": 31,
+      "median_list": 5.0,
+      "permuted_target": 0.011982082866741321,
+      "pool": 263,
+      "uniform_list": 0.020172103261957175
+    },
+    "mobile": {
+      "pages": 95,
+      "any": 91,
+      "localized": 86,
+      "median_list": 5.0,
+      "permuted_target": 0.02306830907054871,
+      "pool": 309,
+      "uniform_list": 0.020235053653551355
+    },
+    "easy": {
+      "pages": 95,
+      "any": 60,
+      "localized": 53,
+      "median_list": 6.0,
+      "permuted_target": 0.014557670772676373,
+      "pool": 371,
+      "uniform_list": 0.018328840970350403
+    },
+    "union": {
+      "pages": 95,
+      "any": 53,
+      "localized": 51,
+      "median_list": 9.0,
+      "permuted_target": 0.020828667413213885,
+      "pool": 488,
+      "uniform_list": 0.022670405522001724
+    }
+  },
+  "pp_minus_union_localized": [
+    0.3263157894736842,
+    0.22105263157894736,
+    0.43157894736842106
+  ]
+}

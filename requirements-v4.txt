@@ -1,0 +1,8 @@
+-r requirements-v3.txt
+easyocr==1.7.2
+scikit-image==0.26.0
+lazy-loader==0.6
+tifffile==2026.12.12
+imageio==2.39.0
+python-bidi==0.6.12
+ninja==1.13.2

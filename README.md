@@ -1,8 +1,26 @@
 # MARS Receipt Benchmark
 
-## Version 3
+## Version 4 · Selective extraction of receipt totals
 
-The [dated CORD protocol](PLAN-v3.md) is the only prospective comparison. The fixed parser found the annotated total on 90 of 95 eligible test receipts with PP-OCRv4 and 43 with English Tesseract. Five of 100 receipts lacked the specified reference. The +49.5 percentage point difference met the ten-point margin. This measures presence anywhere in a list. Selecting the correct amount is a separate task.
+How many mistakes are forced by the requested workload? If a candidate list contains the correct amount on G pages, any list-based system accepting k pages must make at least max(0, k − G) errors. The study separates that lower bound from avoidable page selection and wrong choices among available amounts. A separate calibration experiment weights sellers equally before conditioning on acceptance.
+
+Read the [reproduction guide](REPRODUCE-v4.md) or run `python check4.py` for an offline check of the [released aggregates](results-v4/). The end-to-end command in the guide runs locally on a CPU. Individual scores, OCR text and source documents are excluded from this repository.
+
+| Question | Observed result | Evidence |
+| --- | --- | --- |
+| What happened at half coverage? | Across two Portuguese five-fold repetitions, PP-OCRv4 choice averaged six errors per 380 decisions. The floor was zero, two selected pages lacked the target and four choices were wrong. | [Risk components](results-v4/paddle-estimates.json) |
+| Can rankings change with workload? | Six of 45 PP-OCRv4 policy pairs reversed between half risk and AURC. The choice versus learned-terms reversal recurred in 45.35% of paired seller resamples. | [Paired contrasts](results-v4/paddle-estimates.json) and [Holm adjustment](results-v4/holm.json) |
+| Did the seller test support a cutoff? | In the primary Portuguese split the 10% target accepted 29 of 60 held-out pages with one error. Seller-weighted coverage was 48.59%. The 5% test abstained. Neither external primary split gave a certificate. | [Seller tests](results-v4/seller.json) and [power](results-v4/power.json) |
+| Did the model transfer? | On the reserved SROIE split, the fixed Portuguese model made 40 errors in 173 decisions. After excluding the seven images shared with the training split, it made 39 in 170. | [Local specification](sroie4.py) and [English transfer](results-v4/sroie.json) |
+| Was the value at the total location? | On 95 eligible CORD test images, PP-OCRv4 localized 82 totals, the Tesseract union 51, PP-OCRv5 Mobile 86 and EasyOCR 53. A separate diagnostic used supplied words on all 1,000 records with 966 eligible totals. | [Image experiment](results-v4/cord-localization.json) and [supplied words](results-v4/cord-transcribed.json) |
+
+The Portuguese results and added CORD comparisons are exploratory. The [original CORD plan](PLAN-v3.md) and local SROIE specification have no independent registration. Several [simulated interval coverages](results-v4/simulation.json) fell below the nominal 95%. The risk test assumes independent sellers and a fixed predictor. Performance on small check sets varies substantially.
+
+The [UiPath replay](results-v4/worker.json) checked 30,400 local score records, rebuilt 14,590 ranking prefixes and ran two Tryton sandbox cases. Operational recovery remains a separate study.
+
+## Version 3 · Historical results
+
+The original two-engine comparison used a [dated CORD protocol](PLAN-v3.md). The fixed parser found the annotated total on 90 of 95 eligible test receipts with PP-OCRv4 and 43 with English Tesseract. Five of 100 receipts lacked the specified reference. The +49.5 percentage point difference met the ten-point margin. This measures presence anywhere in a list. Selecting the correct amount is a separate task.
 
 All other analyses are exploratory. On 760 Portuguese pages PP-OCRv4 supplied 695 totals and the older Tesseract pipeline supplied 429. At 380 decisions the choice model averaged seven and 116 errors, respectively, over two seller-disjoint five-fold repetitions. No threshold passed the [seller-level selective error test](results-v3/ltt.json) in Portugal, SROIE or Japan. Abstaining throughout leaves the conditional error undefined. The small generative panel produced no correct answers.
 

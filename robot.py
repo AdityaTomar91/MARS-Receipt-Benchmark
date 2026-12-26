@@ -17,6 +17,9 @@ def audit(root):
     if (root/"scores-v3.csv").is_file():
         from verify3 import verify as replay3
         summary["v3_replay"]=replay3(root,Path(__file__).resolve().parent/"results-v3")
+    if (root/"v4-private-scores.csv").is_file():
+        from verify4 import replay
+        summary["v4_replay"]=replay(root,Path(__file__).resolve().parent/"results-v4")
     return summary
 
 if __name__=="__main__":

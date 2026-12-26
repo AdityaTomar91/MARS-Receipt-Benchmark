@@ -1,0 +1,191 @@
+{
+  "Portugal": {
+    "sellers": 127,
+    "cal": 101,
+    "test": 26,
+    "n": 415,
+    "repetitions": 500,
+    "targets": {
+      "0.05": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 60,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 4.108177032993897,
+          "cal_accepted": 170,
+          "cal_errors": 2
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      },
+      "0.1": {
+        "primary": {
+          "cut": 0.9,
+          "accepted": 29,
+          "errors": 1,
+          "check_pages": 60,
+          "coverage": 0.4858974358974359,
+          "risk": 0.013192612137203167,
+          "first_evalue": 39.14721761579313,
+          "cal_accepted": 170,
+          "cal_errors": 2
+        },
+        "certified": 500,
+        "nonempty": 500,
+        "mean_coverage": 0.4721522692361402,
+        "check_exceed": 39,
+        "median_risk": 0.00555728892865235
+      },
+      "0.2": {
+        "primary": {
+          "cut": 0.6,
+          "accepted": 49,
+          "errors": 4,
+          "check_pages": 60,
+          "coverage": 0.868131868131868,
+          "risk": 0.05907172995780591,
+          "first_evalue": 6459.0547703262155,
+          "cal_accepted": 170,
+          "cal_errors": 2
+        },
+        "certified": 500,
+        "nonempty": 500,
+        "mean_coverage": 0.7462856543098478,
+        "check_exceed": 20,
+        "median_risk": 0.0732317615658363
+      }
+    }
+  },
+  "SROIE626": {
+    "sellers": 234,
+    "cal": 187,
+    "test": 47,
+    "n": 625,
+    "repetitions": 500,
+    "targets": {
+      "0.05": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 176,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 0.004266287037320647,
+          "cal_accepted": 112,
+          "cal_errors": 8
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      },
+      "0.1": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 176,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 0.02360952823560561,
+          "cal_accepted": 112,
+          "cal_errors": 8
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      },
+      "0.2": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 176,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 1.062305129983669,
+          "cal_accepted": 112,
+          "cal_errors": 8
+        },
+        "certified": 30,
+        "nonempty": 30,
+        "mean_coverage": 0.014640816390477405,
+        "check_exceed": 20,
+        "median_risk": 0.21341797656963352
+      }
+    }
+  },
+  "Japan": {
+    "sellers": 143,
+    "cal": 114,
+    "test": 29,
+    "n": 143,
+    "repetitions": 500,
+    "targets": {
+      "0.05": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 29,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 1.0,
+          "cal_accepted": 0,
+          "cal_errors": 0
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      },
+      "0.1": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 29,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 1.0,
+          "cal_accepted": 0,
+          "cal_errors": 0
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      },
+      "0.2": {
+        "primary": {
+          "cut": null,
+          "accepted": 0,
+          "errors": 0,
+          "check_pages": 29,
+          "coverage": 0.0,
+          "risk": null,
+          "first_evalue": 1.0,
+          "cal_accepted": 0,
+          "cal_errors": 0
+        },
+        "certified": 0,
+        "nonempty": 0,
+        "mean_coverage": 0.0,
+        "check_exceed": 0,
+        "median_risk": null
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "reps": 5000,
+  "targets": {
+    "0.05": [
+      {
+        "scenario": "safe",
+        "sellers": 100,
+        "any": 490,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 250,
+        "any": 2212,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 500,
+        "any": 4027,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 100,
+        "any": 47,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 250,
+        "any": 17,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 500,
+        "any": 6,
+        "unsafe": 0
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 100,
+        "any": 12,
+        "unsafe": 12
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 250,
+        "any": 2,
+        "unsafe": 2
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 500,
+        "any": 1,
+        "unsafe": 1
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 100,
+        "any": 502,
+        "unsafe": 11
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 250,
+        "any": 2216,
+        "unsafe": 3
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 500,
+        "any": 4008,
+        "unsafe": 1
+      }
+    ],
+    "0.1": [
+      {
+        "scenario": "safe",
+        "sellers": 100,
+        "any": 1484,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 250,
+        "any": 4032,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 500,
+        "any": 4836,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 100,
+        "any": 28,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 250,
+        "any": 12,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 500,
+        "any": 1,
+        "unsafe": 0
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 100,
+        "any": 3,
+        "unsafe": 3
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 250,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 500,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 100,
+        "any": 1521,
+        "unsafe": 6
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 250,
+        "any": 4077,
+        "unsafe": 0
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 500,
+        "any": 4851,
+        "unsafe": 0
+      }
+    ],
+    "0.2": [
+      {
+        "scenario": "safe",
+        "sellers": 100,
+        "any": 3719,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 250,
+        "any": 4880,
+        "unsafe": 0
+      },
+      {
+        "scenario": "safe",
+        "sellers": 500,
+        "any": 4998,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 100,
+        "any": 7,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 250,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "boundary",
+        "sellers": 500,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 100,
+        "any": 1,
+        "unsafe": 1
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 250,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "unsafe",
+        "sellers": 500,
+        "any": 0,
+        "unsafe": 0
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 100,
+        "any": 3681,
+        "unsafe": 0
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 250,
+        "any": 4899,
+        "unsafe": 0
+      },
+      {
+        "scenario": "mixed",
+        "sellers": 500,
+        "any": 4996,
+        "unsafe": 0
+      }
+    ]
+  }
+}

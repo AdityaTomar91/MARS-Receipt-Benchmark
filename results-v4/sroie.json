@@ -1,0 +1,79 @@
+{
+  "test": {
+    "n": 347,
+    "available": 288,
+    "feasible": 337,
+    "estimates": {
+      "aurc_risk": 0.25374252287869664,
+      "aurc_floor": 0.011339337115705344,
+      "aurc_selection": 0.06027368251847089,
+      "aurc_choice": 0.1821295032445202,
+      "augrc_risk": 0.1535059671619231,
+      "augrc_floor": 0.009970184952952021,
+      "augrc_selection": 0.029607421372156568,
+      "augrc_choice": 0.11392836083681453,
+      "half_risk": 0.23121387283236994,
+      "half_floor": 0.0,
+      "half_selection": 0.04046242774566474,
+      "half_choice": 0.1907514450867052
+    }
+  },
+  "train": {
+    "n": 625,
+    "available": 533,
+    "feasible": 618,
+    "estimates": {
+      "aurc_risk": 0.20320705220435661,
+      "aurc_floor": 0.010036086458615853,
+      "aurc_selection": 0.052409088586023146,
+      "aurc_choice": 0.14076187715971727,
+      "augrc_risk": 0.13672704,
+      "augrc_floor": 0.009248,
+      "augrc_selection": 0.03152384,
+      "augrc_choice": 0.0959552,
+      "half_risk": 0.21794871794871795,
+      "half_floor": 0.0,
+      "half_selection": 0.0673076923076923,
+      "half_choice": 0.15064102564102563
+    }
+  },
+  "all": {
+    "n": 972,
+    "available": 821,
+    "feasible": 955,
+    "estimates": {
+      "aurc_risk": 0.22123436038764638,
+      "aurc_floor": 0.010413186290910089,
+      "aurc_selection": 0.05632529279999144,
+      "aurc_choice": 0.154495881296745,
+      "augrc_risk": 0.14246378008094973,
+      "augrc_floor": 0.009502701146505445,
+      "augrc_selection": 0.030698021981743977,
+      "augrc_choice": 0.1022630569527003,
+      "half_risk": 0.2222222222222222,
+      "half_floor": 0.0,
+      "half_selection": 0.06378600823045268,
+      "half_choice": 0.15843621399176955
+    }
+  },
+  "identical_images": 7,
+  "test_excluding_overlap": {
+    "n": 340,
+    "available": 282,
+    "feasible": 330,
+    "estimates": {
+      "aurc_risk": 0.25537636596319135,
+      "aurc_floor": 0.011352463653372436,
+      "aurc_selection": 0.06055900466526047,
+      "aurc_choice": 0.18346489764455862,
+      "augrc_risk": 0.15386678200692042,
+      "augrc_floor": 0.009965397923875432,
+      "augrc_selection": 0.02953287197231834,
+      "augrc_choice": 0.11436851211072664,
+      "half_risk": 0.22941176470588234,
+      "half_floor": 0.0,
+      "half_selection": 0.041176470588235294,
+      "half_choice": 0.18823529411764706
+    }
+  }
+}
