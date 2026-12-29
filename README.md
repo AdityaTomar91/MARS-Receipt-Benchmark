@@ -1,5 +1,15 @@
 # MARS Receipt Benchmark
 
+## Version 5 · Seller-level risk control for receipt extraction
+
+The [dated plan](PLAN-v5.md) sets out the Japanese check. The [reproduction guide](REPRODUCE-v5.md) covers access terms, CPU commands and assumptions. Run `python check5.py` for a local check of the [aggregate results](results-v5/).
+
+On 340 held-out Japanese store-name groups, the planned 10% rule accepted 316 of 353 receipts with 19 errors. Equal-group coverage was 89.66% and conditional error was 6.07%. The input was transcribed text with geometry. The Portuguese OCR rule accepted 29 of 60 pages with one error. In-domain SROIE and CORD abstained at this target. CORD groups are approximate layout bins.
+
+In a four-copy simulation at a 5% target, an adaptive test monitored over sellers first reached 80% power at 425 sellers. Monitoring the original fixed mixture reached it at 375. One page per seller needed 300. Treating correlated copies as independent inflated false certificates. These counts depend on the simulated distribution.
+
+Additional results cover the coverage ceiling, full-network CPU fine-tuning, a prompted Donut baseline, field-level choices and interval calibration. The release contains code and aggregates. Earlier releases below document the research history.
+
 ## Version 4 · Selective extraction of receipt totals
 
 How many mistakes are forced by the requested workload? If a candidate list contains the correct amount on G pages, any list-based system accepting k pages must make at least max(0, k − G) errors. The study separates that lower bound from avoidable page selection and wrong choices among available amounts. A separate calibration experiment weights sellers equally before conditioning on acceptance.

@@ -1,0 +1,33 @@
+# Reproducing the seller-level study
+
+## Commands
+
+The [dated Japanese analysis plan](https://github.com/AdityaTomar91/MARS-Receipt-Benchmark/blob/438d5bcbe1fb87fbc9bc8943e44332b4950258f6/PLAN-v5.md) preceded retrieval of the seven additional shards. It is a GitHub record without independent registration. The other comparisons, including the Portuguese data and all method selection, are exploratory.
+
+Use 64-bit CPython 3.12.16 on Windows. Install the same pinned CPU environment as v4 with `python -m pip install --no-deps -r requirements-v4.txt`. One headless OpenCV provider serves both OCR libraries. Run the unit suite from the repository root with `python -m unittest -v`. The lightweight command `python check5.py` uses only the standard library. It checks released arithmetic and cohort accounting. It does not re-read the source labels.
+
+For a new study, choose two separate, empty directories outside the checkout. The private directory holds data, model weights, predictions, local checkpoints and earlier caches. The aggregate directory contains no text from receipts. Downloading the public inputs requires a network connection, several GB of space and time for local CPU inference.
+
+~~~text
+python reproduce5.py ../private-v5 ../aggregate-v5
+~~~
+
+The driver runs v4 first, then v5. If using verified v4 inputs and fitted outputs generated with the same settings, add `--reuse-v4`. Stages reuse existing files under the private root. Use a fresh root for independent retraining. The original execution ran stages individually using cached v4 data. A warm rerun can validate the analysis but does not repeat training from random initialization. No network inference or paid service is used. The older v3 GPU scripts are separate.
+
+## Input records
+
+* The [Portuguese invoice collection](https://zenodo.org/records/6371710) by Francisco Cruz and Mauro Castelli carries CC BY 4.0. Use its historical 345 training and 415 calibration or check pages. Group by seller number. OCR candidates come from RapidOCR with PP-OCRv4 or Portuguese Tesseract. The replay includes the v4 scores for the wider uncertainty bands.
+* The [rth SROIE v2 card](https://huggingface.co/datasets/rth/sroie-2019-v2) lists CC BY 2.0. The in-domain analysis pools both shards, removes exact repeated grayscale pixel digests and uses normalized company names. Its new split does not preserve the v4 test designation. The SROIE-trained LayoutLMv3 checkpoint never scores this corpus.
+* [CORD v2](https://huggingface.co/datasets/naver-clova-ix/cord-v2) by NAVER CLOVA lists CC BY 4.0. We derive line and layout features from supplied transcriptions. The group proxy bins line count, left and right extents and the count of top-quarter words. It cannot identify merchants. A separate image experiment uses the official test images only.
+* The [JaWildText receipt subset](https://huggingface.co/datasets/llm-jp/jawildtext) from LLM-jp lists Apache 2.0. The original store names, amount labels and text remain private. The transcription analysis uses the first shard for fitting and removes repeated image IDs and previously seen training stores. The pinned files and checksums are in japan5.py.
+* The [WildReceipt metadata](https://github.com/open-mmlab/mmocr/blob/main/dataset_zoo/wildreceipt/metafile.yml) provides no licence and [DocILE](https://docile.rossum.ai/) requires a separate grant. Neither is in these results. Follow each provider's terms before retrieving inputs. No source documents, raw words, local data paths, scores, manuscripts or deposit files are distributed here.
+
+## Result map
+
+* [domains](results-v5/domains.json) reports all planned outcomes, raw counts, separate check estimates, shortlist diagnostics and fixed thresholds. SROIE and CORD use seed 50174 with a 40% fitting split by group, followed by 65% of remaining groups for calibration. Japan uses seed 50173. Portugal uses 41207. Fractions round down. The pooled rankings use calibration and check pages together for descriptive comparison only. Individual scores are independent of calibration tuning.
+* [followup](results-v5/followup.json) gives conditional Japanese intervals using 5,000 check-group resamples and the historical Tesseract pipeline. The three-field models fit on disjoint groups. For test OCR, exclude every layout bin present on the official test images from the training pool. Shortlist and field floors are oracle diagnostics. The fixed maximum-value illustration in domains.json is a mechanical control. Main field results use learned models.
+* [networks](results-v5/networks.json) compares the fixed Portuguese choice model, frozen network, adapted classifier and one epoch of full LayoutLMv3 training on the same split. The full model uses truncation at 256 subwords, SGD at 0.0005 and batches of eight. The frozen and classifier variants reuse the earlier 512-subword representations. [Donut](results-v5/donut.json) uses a CORD-trained vision-language model with an explicit total-field prompt. Decode failures are errors. It is a small generative reference with no seller certification or claim of pretraining independence.
+* [Power](results-v5/power.json) reports 10,000 simulations per setting. The unsafe single-cutoff population has risk 1.05 times each target. The sequential example has a safe first threshold and an unsafe second. Average population coverage counts abstention as zero. [Correlation](results-v5/correlation.json) changes the dependence among four pages. Distinguish high-probability selective risk from standard conformal risk control (CRC) on the unconditional error fraction. The CRC rows show how often that policy would exceed a selective target. CRC supplies no such certificate.
+* [Alarm](results-v5/alarm.json) tests the opposite null on new independent groups at one fixed cutoff. A later crossing can flag harm. This simulation has no live deployment data. Time-uniform inference requires the corresponding conditional mean restriction, a locked predictor, complete seller outcomes and a fixed target. Repeated model selection invalidates this interpretation.
+* [Intervals](results-v5/intervals.json) includes the original and second development simulations and an additional 2,000 cohorts after choosing the outer envelope. Mean widths matter. Coverage of one component does not guarantee joint coverage. [Portuguese estimates](results-v5/band.json) use the same envelope with 2,000 resamples and a delete-one-seller jackknife.
+* UiPath invokes check5.py on the public v5 summaries and the previous v4 replay when available. Its separate Tryton cases are sandbox controls, outside the document accuracy study. No financial or human-review outcomes are inferred.

@@ -20,6 +20,10 @@ def audit(root):
     if (root/"v4-private-scores.csv").is_file():
         from verify4 import replay
         summary["v4_replay"]=replay(root,Path(__file__).resolve().parent/"results-v4")
+    release=Path(__file__).resolve().parent/"results-v5"
+    if release.is_dir():
+        from check5 import verify as verify5
+        summary["v5_aggregates"]=verify5(release)
     return summary
 
 if __name__=="__main__":

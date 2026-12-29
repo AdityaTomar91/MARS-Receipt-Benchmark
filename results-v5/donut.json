@@ -1,0 +1,16 @@
+{
+  "all": {
+    "n": 95,
+    "exact": 15,
+    "valid": 66,
+    "supported": 50,
+    "supported_correct": 15
+  },
+  "half": {
+    "n": 47,
+    "exact": 11,
+    "valid": 36,
+    "supported": 31,
+    "supported_correct": 11
+  }
+}

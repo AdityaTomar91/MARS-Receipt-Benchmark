@@ -1,0 +1,336 @@
+{
+  "Japan": {
+    "cut": 0.6,
+    "groups": 340,
+    "singleton": 331,
+    "coverage": [
+      0.8627450980392156,
+      0.9284313725490195
+    ],
+    "risk": [
+      0.035540717258121454,
+      0.0892569362455726
+    ],
+    "zero": 0
+  },
+  "Tesseract": {
+    "cal_groups": 101,
+    "check_groups": 26,
+    "cal_pages": 355,
+    "check_pages": 60,
+    "check_recall": 0.35970695970695965,
+    "targets": {
+      "0.05": {
+        "ceiling": 0.3786389049546944,
+        "methods": {
+          "adaptive": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "terminal": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.7,
+            "accept": 13,
+            "errors": 2,
+            "coverage": 0.1936813186813187,
+            "joint": 0.010989010989010988,
+            "risk": 0.05673758865248226,
+            "share": 0.5115198574338087,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          }
+        }
+      },
+      "0.1": {
+        "ceiling": 0.3996743996743996,
+        "methods": {
+          "adaptive": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "terminal": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.5,
+            "accept": 21,
+            "errors": 6,
+            "coverage": 0.32362637362637364,
+            "joint": 0.07967032967032966,
+            "risk": 0.24617996604414258,
+            "share": 0.8097250509164972,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          }
+        }
+      },
+      "0.2": {
+        "ceiling": 0.44963369963369954,
+        "methods": {
+          "adaptive": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "terminal": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": 0.8,
+            "accept": 12,
+            "errors": 2,
+            "coverage": 0.17445054945054944,
+            "joint": 0.010989010989010988,
+            "risk": 0.06299212598425197,
+            "share": 0.38798370672097765,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.3,
+            "accept": 27,
+            "errors": 10,
+            "coverage": 0.4967032967032967,
+            "joint": 0.23351648351648352,
+            "risk": 0.47013274336283184,
+            "share": 1.1046843177189412,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          }
+        }
+      }
+    }
+  },
+  "fields": {
+    "transcribed": {
+      "train": 184,
+      "test": 222,
+      "risk": {
+        "50": {
+          "n": 111,
+          "floor": 0,
+          "selection": 0,
+          "wrong": 64,
+          "errors": 64
+        },
+        "80": {
+          "n": 177,
+          "floor": 0,
+          "selection": 1,
+          "wrong": 126,
+          "errors": 127
+        },
+        "100": {
+          "n": 222,
+          "floor": 1,
+          "selection": 0,
+          "wrong": 174,
+          "errors": 175
+        }
+      }
+    },
+    "test_ocr": {
+      "train": 75,
+      "test": 39,
+      "risk": {
+        "50": {
+          "n": 19,
+          "floor": 0,
+          "selection": 3,
+          "wrong": 16,
+          "errors": 19
+        },
+        "80": {
+          "n": 31,
+          "floor": 0,
+          "selection": 5,
+          "wrong": 27,
+          "errors": 32
+        },
+        "100": {
+          "n": 39,
+          "floor": 8,
+          "selection": 0,
+          "wrong": 32,
+          "errors": 40
+        }
+      }
+    }
+  }
+}
