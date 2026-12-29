@@ -1,0 +1,745 @@
+{
+  "train_groups": 126,
+  "train_pages": 345,
+  "groups": 127,
+  "pages": 415,
+  "cal": 101,
+  "check": 26,
+  "singletons": 68,
+  "max_group": 62,
+  "group_median": 1.0,
+  "feasible": 414,
+  "available": 371,
+  "right": 312,
+  "group_recall": 0.9225836353789111,
+  "repetitions": 1000,
+  "dependence": {
+    "0.9": {
+      "pair": {
+        "groups": 33,
+        "accepted": 164,
+        "wrong": 3,
+        "ordered_pairs": 2290,
+        "both_wrong_pairs": 0,
+        "marginal": 0.03263403263403263,
+        "joint": 0.0,
+        "rho": -0.033734939759036145,
+        "undefined": 96,
+        "interval": [
+          -0.08470290771175726,
+          -0.002336448598130841
+        ]
+      },
+      "gain": {
+        "mean_gap": 0.0031950769611637014,
+        "lower": 0.0010994464173832595,
+        "upper": 0.020645160504196756,
+        "diverse": 23,
+        "log_one": 0.027675635399864364,
+        "log_all": 0.03087071236102807
+      }
+    },
+    "0.0": {
+      "pair": {
+        "groups": 59,
+        "accepted": 346,
+        "wrong": 85,
+        "ordered_pairs": 7048,
+        "both_wrong_pairs": 1158,
+        "marginal": 0.199109149765246,
+        "joint": 0.08606303423591381,
+        "rho": 0.29109001433367804,
+        "undefined": 0,
+        "interval": [
+          0.0261382426101692,
+          0.5277745157848021
+        ]
+      },
+      "gain": {
+        "mean_gap": 0.03184426910535551,
+        "lower": 0.010234897453459008,
+        "upper": 0.1921886299593969,
+        "diverse": 22,
+        "log_one": -0.2511394417368809,
+        "log_all": -0.21929517263152543
+      }
+    }
+  },
+  "main": {
+    "0.05": {
+      "ceiling": 0.9851551956815116,
+      "rules": {
+        "adaptive": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "one": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "pooled": {
+          "issued": true,
+          "coverage": 0.48589743589743595,
+          "joint": 0.00641025641025641,
+          "risk": 0.013192612137203165,
+          "share": 0.4932191780821918,
+          "cut": 0.9,
+          "accepted": 29,
+          "wrong": 1
+        },
+        "mixture": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "hb": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "fixed_all": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "fixed_one": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "0.1": {
+      "ceiling": 1.0,
+      "rules": {
+        "adaptive": {
+          "issued": true,
+          "coverage": 0.48589743589743595,
+          "joint": 0.00641025641025641,
+          "risk": 0.013192612137203165,
+          "share": 0.48589743589743595,
+          "cut": 0.9,
+          "accepted": 29,
+          "wrong": 1
+        },
+        "one": {
+          "issued": true,
+          "coverage": 0.48589743589743595,
+          "joint": 0.00641025641025641,
+          "risk": 0.013192612137203165,
+          "share": 0.48589743589743595,
+          "cut": 0.9,
+          "accepted": 29,
+          "wrong": 1
+        },
+        "pooled": {
+          "issued": true,
+          "coverage": 0.8681318681318682,
+          "joint": 0.05128205128205128,
+          "risk": 0.0590717299578059,
+          "share": 0.8681318681318682,
+          "cut": 0.6,
+          "accepted": 49,
+          "wrong": 4
+        },
+        "mixture": {
+          "issued": true,
+          "coverage": 0.48589743589743595,
+          "joint": 0.00641025641025641,
+          "risk": 0.013192612137203165,
+          "share": 0.48589743589743595,
+          "cut": 0.9,
+          "accepted": 29,
+          "wrong": 1
+        },
+        "hb": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "fixed_all": {
+          "issued": true,
+          "coverage": 0.48589743589743595,
+          "joint": 0.00641025641025641,
+          "risk": 0.013192612137203165,
+          "share": 0.48589743589743595,
+          "cut": 0.9,
+          "accepted": 29,
+          "wrong": 1
+        },
+        "fixed_one": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "csa": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "scrc": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "bonferroni": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "empirical": {
+          "issued": true,
+          "coverage": 0.8681318681318682,
+          "joint": 0.05128205128205128,
+          "risk": 0.0590717299578059,
+          "share": 0.8681318681318682,
+          "cut": 0.6,
+          "accepted": 49,
+          "wrong": 4
+        },
+        "mix_cp": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "mix_macro": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "joint_bet": {
+          "issued": true,
+          "coverage": 0.7417582417582418,
+          "joint": 0.04487179487179487,
+          "risk": 0.06049382716049383,
+          "share": 0.7417582417582418,
+          "cut": 0.7,
+          "accepted": 41,
+          "wrong": 3
+        },
+        "crc": {
+          "issued": true,
+          "coverage": 0.9102564102564101,
+          "joint": 0.06776556776556776,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564101,
+          "cut": 0.5,
+          "accepted": 54,
+          "wrong": 7
+        },
+        "hcp": {
+          "issued": true,
+          "coverage": 0.9102564102564104,
+          "joint": 0.06776556776556777,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564104,
+          "cut": null,
+          "accepted": 54,
+          "wrong": 7
+        },
+        "score": {
+          "issued": true,
+          "coverage": 0.9166666666666667,
+          "joint": 0.07417582417582418,
+          "risk": 0.08091908091908091,
+          "share": 0.9166666666666667,
+          "cut": null,
+          "accepted": 55,
+          "wrong": 8
+        }
+      }
+    },
+    "0.2": {
+      "ceiling": 1.0,
+      "rules": {
+        "adaptive": {
+          "issued": true,
+          "coverage": 0.9102564102564101,
+          "joint": 0.06776556776556776,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564101,
+          "cut": 0.5,
+          "accepted": 54,
+          "wrong": 7
+        },
+        "one": {
+          "issued": true,
+          "coverage": 0.9102564102564101,
+          "joint": 0.06776556776556776,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564101,
+          "cut": 0.5,
+          "accepted": 54,
+          "wrong": 7
+        },
+        "pooled": {
+          "issued": true,
+          "coverage": 0.9166666666666667,
+          "joint": 0.07417582417582418,
+          "risk": 0.08091908091908091,
+          "share": 0.9166666666666667,
+          "cut": 0.4,
+          "accepted": 55,
+          "wrong": 8
+        },
+        "mixture": {
+          "issued": true,
+          "coverage": 0.8681318681318682,
+          "joint": 0.05128205128205128,
+          "risk": 0.0590717299578059,
+          "share": 0.8681318681318682,
+          "cut": 0.6,
+          "accepted": 49,
+          "wrong": 4
+        },
+        "hb": {
+          "issued": false,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "share": 0.0,
+          "cut": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "fixed_all": {
+          "issued": true,
+          "coverage": 0.9102564102564101,
+          "joint": 0.06776556776556776,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564101,
+          "cut": 0.5,
+          "accepted": 54,
+          "wrong": 7
+        },
+        "fixed_one": {
+          "issued": true,
+          "coverage": 0.9102564102564101,
+          "joint": 0.06776556776556776,
+          "risk": 0.0744466800804829,
+          "share": 0.9102564102564101,
+          "cut": 0.5,
+          "accepted": 54,
+          "wrong": 7
+        }
+      }
+    }
+  },
+  "repeated": {
+    "0.05": {
+      "rules": {
+        "adaptive": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "one": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "pooled": {
+          "issued": 799,
+          "mean_coverage": 0.3588943725181628,
+          "nonempty": 799,
+          "exceeded": 56,
+          "exceed_fraction": 0.07008760951188986,
+          "median_risk": 0.005865102639296188,
+          "mean_check_risk": 0.015555975971283338
+        },
+        "mixture": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "hb": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "fixed_all": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "fixed_one": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        }
+      },
+      "adaptive_minus_one": {
+        "mean": 0.0,
+        "allocation_range": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      },
+      "fixed_all_minus_one": {
+        "mean": 0.0,
+        "allocation_range": [
+          0.0,
+          0.0
+        ],
+        "wins": 0,
+        "losses": 0
+      }
+    },
+    "0.1": {
+      "rules": {
+        "adaptive": {
+          "issued": 780,
+          "mean_coverage": 0.3497541328742941,
+          "nonempty": 780,
+          "exceeded": 52,
+          "exceed_fraction": 0.06666666666666667,
+          "median_risk": 0.007710323862016475,
+          "mean_check_risk": 0.02465786084380556
+        },
+        "one": {
+          "issued": 718,
+          "mean_coverage": 0.34870010204848917,
+          "nonempty": 718,
+          "exceeded": 82,
+          "exceed_fraction": 0.11420612813370473,
+          "median_risk": 0.015520255908295857,
+          "mean_check_risk": 0.034751002302555595
+        },
+        "pooled": {
+          "issued": 1000,
+          "mean_coverage": 0.7092606704227671,
+          "nonempty": 1000,
+          "exceeded": 268,
+          "exceed_fraction": 0.268,
+          "median_risk": 0.06814571847021349,
+          "mean_check_risk": 0.07144672765611815
+        },
+        "mixture": {
+          "issued": 999,
+          "mean_coverage": 0.4720657404871114,
+          "nonempty": 999,
+          "exceeded": 95,
+          "exceed_fraction": 0.09509509509509509,
+          "median_risk": 0.005582339507739154,
+          "mean_check_risk": 0.025930579028741317
+        },
+        "hb": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "fixed_all": {
+          "issued": 691,
+          "mean_coverage": 0.30688351751295295,
+          "nonempty": 691,
+          "exceeded": 63,
+          "exceed_fraction": 0.09117221418234443,
+          "median_risk": 0.013521470787080454,
+          "mean_check_risk": 0.029663714924406014
+        },
+        "fixed_one": {
+          "issued": 559,
+          "mean_coverage": 0.28155295452755125,
+          "nonempty": 559,
+          "exceeded": 61,
+          "exceed_fraction": 0.10912343470483005,
+          "median_risk": 0.02040624412262554,
+          "mean_check_risk": 0.03678333981125726
+        },
+        "csa": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "scrc": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "bonferroni": {
+          "issued": 26,
+          "mean_coverage": 0.012481697827262342,
+          "nonempty": 26,
+          "exceeded": 8,
+          "exceed_fraction": 0.3076923076923077,
+          "median_risk": 0.0721745521939404,
+          "mean_check_risk": 0.0668571681716999
+        },
+        "empirical": {
+          "issued": 1000,
+          "mean_coverage": 0.7595840269945109,
+          "nonempty": 1000,
+          "exceeded": 415,
+          "exceed_fraction": 0.415,
+          "median_risk": 0.0894308943089431,
+          "mean_check_risk": 0.09175045971409294
+        },
+        "mix_cp": {
+          "issued": 492,
+          "mean_coverage": 0.24198202908202907,
+          "nonempty": 492,
+          "exceeded": 45,
+          "exceed_fraction": 0.09146341463414634,
+          "median_risk": 0.020048809106603872,
+          "mean_check_risk": 0.03398868827191103
+        },
+        "mix_macro": {
+          "issued": 0,
+          "mean_coverage": 0.0,
+          "nonempty": 0,
+          "exceeded": 0,
+          "exceed_fraction": null,
+          "median_risk": null,
+          "mean_check_risk": null
+        },
+        "joint_bet": {
+          "issued": 1000,
+          "mean_coverage": 0.6604743261666647,
+          "nonempty": 1000,
+          "exceeded": 266,
+          "exceed_fraction": 0.266,
+          "median_risk": 0.06642952345031594,
+          "mean_check_risk": 0.06969346752006252
+        },
+        "crc": {
+          "issued": 1000,
+          "mean_coverage": 0.7894911743274645,
+          "nonempty": 1000,
+          "exceeded": 513,
+          "exceed_fraction": 0.513,
+          "median_risk": 0.10154553049289894,
+          "mean_check_risk": 0.10179048539932768
+        },
+        "hcp": {
+          "issued": 1000,
+          "mean_coverage": 0.8119374373088083,
+          "nonempty": 1000,
+          "exceeded": 556,
+          "exceed_fraction": 0.556,
+          "median_risk": 0.1085515097073137,
+          "mean_check_risk": 0.11599282442429946
+        },
+        "score": {
+          "issued": 1000,
+          "mean_coverage": 0.8147190029802932,
+          "nonempty": 1000,
+          "exceeded": 573,
+          "exceed_fraction": 0.573,
+          "median_risk": 0.11151055772198515,
+          "mean_check_risk": 0.11904065052060778
+        }
+      },
+      "adaptive_minus_one": {
+        "mean": 0.001054030825805024,
+        "allocation_range": [
+          -0.6059331797235022,
+          0.5577003205128204
+        ],
+        "wins": 204,
+        "losses": 259
+      },
+      "fixed_all_minus_one": {
+        "mean": 0.0253305629854017,
+        "allocation_range": [
+          -0.627925824175824,
+          0.5469902073732718
+        ],
+        "wins": 294,
+        "losses": 234
+      }
+    },
+    "0.2": {
+      "rules": {
+        "adaptive": {
+          "issued": 1000,
+          "mean_coverage": 0.789012583205325,
+          "nonempty": 1000,
+          "exceeded": 80,
+          "exceed_fraction": 0.08,
+          "median_risk": 0.09818600295355392,
+          "mean_check_risk": 0.10339309424214042
+        },
+        "one": {
+          "issued": 1000,
+          "mean_coverage": 0.7938634909594586,
+          "nonempty": 1000,
+          "exceeded": 88,
+          "exceed_fraction": 0.088,
+          "median_risk": 0.10076155728329644,
+          "mean_check_risk": 0.10691275584372914
+        },
+        "pooled": {
+          "issued": 1000,
+          "mean_coverage": 0.856462164060551,
+          "nonempty": 1000,
+          "exceeded": 256,
+          "exceed_fraction": 0.256,
+          "median_risk": 0.14648245101429924,
+          "mean_check_risk": 0.15174148034556287
+        },
+        "mixture": {
+          "issued": 1000,
+          "mean_coverage": 0.7500352864877057,
+          "nonempty": 1000,
+          "exceeded": 45,
+          "exceed_fraction": 0.045,
+          "median_risk": 0.07374303148951036,
+          "mean_check_risk": 0.08543735242277477
+        },
+        "hb": {
+          "issued": 81,
+          "mean_coverage": 0.05053032984041048,
+          "nonempty": 81,
+          "exceeded": 17,
+          "exceed_fraction": 0.20987654320987653,
+          "median_risk": 0.10318528488111262,
+          "mean_check_risk": 0.12153840556393063
+        },
+        "fixed_all": {
+          "issued": 1000,
+          "mean_coverage": 0.7951645162931452,
+          "nonempty": 1000,
+          "exceeded": 90,
+          "exceed_fraction": 0.09,
+          "median_risk": 0.10162544376962124,
+          "mean_check_risk": 0.10648837182247152
+        },
+        "fixed_one": {
+          "issued": 1000,
+          "mean_coverage": 0.7585779039210491,
+          "nonempty": 1000,
+          "exceeded": 82,
+          "exceed_fraction": 0.082,
+          "median_risk": 0.09001969611705123,
+          "mean_check_risk": 0.0975576637566617
+        }
+      },
+      "adaptive_minus_one": {
+        "mean": -0.004850907754133557,
+        "allocation_range": [
+          -0.12392208485958475,
+          0.1538875103391231
+        ],
+        "wins": 148,
+        "losses": 273
+      },
+      "fixed_all_minus_one": {
+        "mean": 0.036586612372096226,
+        "allocation_range": [
+          -0.10671415278270108,
+          0.2938583884753238
+        ],
+        "wins": 375,
+        "losses": 87
+      }
+    }
+  },
+  "check_pages": 60,
+  "check_singletons": 12,
+  "check_g": 0.9358974358974359
+}

@@ -1,5 +1,19 @@
 # MARS Receipt Benchmark
 
+## Version 6 · Repeated observations in selective extraction
+
+Read the [dated plan](PLAN-v6.md), [reproduction guide](REPRODUCE-v6.md) and [aggregate results](results-v6/). Run `python check6.py` to check the public summaries offline. The GitHub plan is a public timestamp without independent registration.
+
+The primary study uses Portuguese seller tax identifiers. At a 10% target, mean coverage over 1,000 paired allocations was 34.98% with adaptive betting and 34.87% with one exact draw. The terminal mixture covered 47.21%. These repeated allocations reuse 127 sellers. They measure sensitivity to allocation.
+
+The estimated error correlation among 59 sellers with repeated feasible pages was 0.291. In a simulation at this correlation with 400 groups, splitting each group into four identifiers increased unsafe adaptive issuance from 0.69% to 11.03%. Those are simulation frequencies. Held-out risk exceedances on the public benchmarks answer a different question.
+
+The Japanese image analysis found the correct candidate on 711 of 990 evaluation pages, compared with 989 using the supplied transcripts under the same cue restrictions. Store names are proxies. Only 22 groups reached the first OCR cutoff, so both primary tests abstained at 10%. A separate NIST task evaluates repeated handwritten digits grouped by writer. It is independent of the receipt analysis.
+
+Of 3,580 writer groups, 1,432 were reserved for fitting. On the other 2,148 writers the adaptive and exact procedures both reached 100% mean coverage at a 10% target. At 5% their mean coverages were 100% and 99.78%. A separate 60-page Portuguese SmolVLM comparison gave 14 correct selections with ascending options, seven with reversed options and 13 with a blank image. See [the control counts](results-v6/vision.json) before attributing performance to image content.
+
+The public release contains code, instructions and summaries. Source records, model weights and individual predictions remain outside the repository. Earlier studies below retain their original labels and settings.
+
 ## Version 5 · Seller-level risk control for receipt extraction
 
 The [dated plan](PLAN-v5.md) sets out the Japanese check. The [reproduction guide](REPRODUCE-v5.md) covers access terms, CPU commands and assumptions. Run `python check5.py` for a local check of the [aggregate results](results-v5/).

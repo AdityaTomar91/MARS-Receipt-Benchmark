@@ -1,0 +1,12 @@
+{
+  "pages": 60,
+  "available": 55,
+  "ascending_correct": 14,
+  "descending_correct": 7,
+  "blank_correct": 13,
+  "reversal_changes": 54,
+  "blank_changes": 20,
+  "choice_correct": 48,
+  "multiple": 60,
+  "truncated": 0
+}

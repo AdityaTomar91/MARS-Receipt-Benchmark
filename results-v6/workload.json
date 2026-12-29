@@ -1,0 +1,74 @@
+{
+  "portugal": {
+    "check": {
+      "feasible": 0.9999999999999999,
+      "correct": 0.8617216117216115,
+      "recall": 0.9358974358974358,
+      "candidate_cap": 1.0,
+      "fixed_cap": 0.9574684574684572,
+      "candidate_feasible_cap": 0.9999999999999999,
+      "first_groups": 15,
+      "first_items": 29,
+      "first_wrong": 1
+    },
+    "all": {
+      "feasible": 0.9988751406074238,
+      "correct": 0.7730797763182826,
+      "recall": 0.9225836353789109,
+      "candidate_cap": 1.0,
+      "fixed_cap": 0.8589775292425362,
+      "candidate_feasible_cap": 0.9988751406074238,
+      "first_groups": 68,
+      "first_items": 199,
+      "first_wrong": 3
+    }
+  },
+  "japan": {
+    "check": {
+      "feasible": 0.9941176470588236,
+      "correct": 0.3637254901960784,
+      "recall": 0.7014705882352941,
+      "candidate_cap": 0.7794117647058822,
+      "fixed_cap": 0.40413943355119825,
+      "candidate_feasible_cap": 0.7794117647058822,
+      "first_groups": 8,
+      "first_items": 8,
+      "first_wrong": 1
+    },
+    "all": {
+      "feasible": 0.9891752577319588,
+      "correct": 0.4305841924398625,
+      "recall": 0.718041237113402,
+      "candidate_cap": 0.7978235967926688,
+      "fixed_cap": 0.4784268804887361,
+      "candidate_feasible_cap": 0.7978235967926688,
+      "first_groups": 22,
+      "first_items": 22,
+      "first_wrong": 1
+    }
+  },
+  "writers": {
+    "check": {
+      "feasible": 0.9999999999999898,
+      "correct": 0.9605939716311959,
+      "recall": 0.9999999999999898,
+      "candidate_cap": 1.0,
+      "fixed_cap": 0.9999999999999898,
+      "candidate_feasible_cap": 0.9999999999999898,
+      "first_groups": 752,
+      "first_items": 20905,
+      "first_wrong": 158
+    },
+    "all": {
+      "feasible": 1.0,
+      "correct": 0.9629068452089621,
+      "recall": 1.0,
+      "candidate_cap": 1.0,
+      "fixed_cap": 1.0,
+      "candidate_feasible_cap": 1.0,
+      "first_groups": 2148,
+      "first_items": 59775,
+      "first_wrong": 401
+    }
+  }
+}

@@ -24,6 +24,10 @@ def audit(root):
     if release.is_dir():
         from check5 import verify as verify5
         summary["v5_aggregates"]=verify5(release)
+    release=Path(__file__).resolve().parent/"results-v6"
+    if release.is_dir():
+        from check6 import verify as verify6
+        summary["v6_aggregates"]=verify6(release)
     return summary
 
 if __name__=="__main__":

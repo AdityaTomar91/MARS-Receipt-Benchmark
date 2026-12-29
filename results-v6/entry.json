@@ -1,0 +1,42 @@
+{
+  "japan": {
+    "adaptive": {
+      "issued": 121,
+      "mean_coverage": 0.010719607843137254,
+      "nonempty": 121,
+      "exceeded": 44,
+      "exceed_fraction": 0.36363636363636365,
+      "median_risk": 0.08955223880597014,
+      "mean_check_risk": 0.0850134779678721
+    },
+    "one": {
+      "issued": 172,
+      "mean_coverage": 0.014333823529411765,
+      "nonempty": 172,
+      "exceeded": 66,
+      "exceed_fraction": 0.38372093023255816,
+      "median_risk": 0.09302325581395349,
+      "mean_check_risk": 0.10007602248895667
+    }
+  },
+  "portugal": {
+    "adaptive": {
+      "issued": 87,
+      "mean_coverage": 0.05197049352976772,
+      "nonempty": 87,
+      "exceeded": 57,
+      "exceed_fraction": 0.6551724137931034,
+      "median_risk": 0.11944489443274475,
+      "mean_check_risk": 0.11408144921012676
+    },
+    "one": {
+      "issued": 208,
+      "mean_coverage": 0.12675813711378228,
+      "nonempty": 208,
+      "exceeded": 86,
+      "exceed_fraction": 0.41346153846153844,
+      "median_risk": 0.08564895174558133,
+      "mean_check_risk": 0.08761513723496941
+    }
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "excluded": {
+    "ineligible": 10,
+    "known_store": 5,
+    "duplicate": 3
+  },
+  "transcript": {
+    "cal_groups": 630,
+    "check_groups": 340,
+    "cal_pages": 637,
+    "check_pages": 353,
+    "check_recall": 0.9970588235294118,
+    "targets": {
+      "0.05": {
+        "ceiling": 1.0,
+        "methods": {
+          "adaptive": {
+            "cut": 0.8,
+            "accept": 214,
+            "errors": 12,
+            "coverage": 0.6058823529411764,
+            "joint": 0.03529411764705882,
+            "risk": 0.05825242718446602,
+            "share": 0.6058823529411764,
+            "first_crossing": 132
+          },
+          "terminal": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": 0.9,
+            "accept": 163,
+            "errors": 9,
+            "coverage": 0.46813725490196084,
+            "joint": 0.026470588235294117,
+            "risk": 0.056544502617801036,
+            "share": 0.46813725490196084,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": 0.9,
+            "accept": 163,
+            "errors": 9,
+            "coverage": 0.46813725490196084,
+            "joint": 0.026470588235294117,
+            "risk": 0.056544502617801036,
+            "share": 0.46813725490196084,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": null,
+            "accept": 0,
+            "errors": 0,
+            "coverage": 0.0,
+            "joint": 0.0,
+            "risk": null,
+            "share": 0.0,
+            "first_crossing": null
+          }
+        }
+      },
+      "0.1": {
+        "ceiling": 1.0,
+        "methods": {
+          "adaptive": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": 163
+          },
+          "terminal": {
+            "cut": 0.8,
+            "accept": 214,
+            "errors": 12,
+            "coverage": 0.6058823529411764,
+            "joint": 0.03529411764705882,
+            "risk": 0.05825242718446602,
+            "share": 0.6058823529411764,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": 0.8,
+            "accept": 214,
+            "errors": 12,
+            "coverage": 0.6058823529411764,
+            "joint": 0.03529411764705882,
+            "risk": 0.05825242718446602,
+            "share": 0.6058823529411764,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.5,
+            "accept": 304,
+            "errors": 48,
+            "coverage": 0.8578431372549018,
+            "joint": 0.13970588235294118,
+            "risk": 0.1628571428571429,
+            "share": 0.8578431372549018,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": 0.7,
+            "accept": 248,
+            "errors": 24,
+            "coverage": 0.703921568627451,
+            "joint": 0.07058823529411765,
+            "risk": 0.10027855153203341,
+            "share": 0.703921568627451,
+            "first_crossing": null
+          }
+        }
+      },
+      "0.2": {
+        "ceiling": 1.0,
+        "methods": {
+          "adaptive": {
+            "cut": 0.5,
+            "accept": 304,
+            "errors": 48,
+            "coverage": 0.8578431372549018,
+            "joint": 0.13970588235294118,
+            "risk": 0.1628571428571429,
+            "share": 0.8578431372549018,
+            "first_crossing": 160
+          },
+          "terminal": {
+            "cut": 0.5,
+            "accept": 304,
+            "errors": 48,
+            "coverage": 0.8578431372549018,
+            "joint": 0.13970588235294118,
+            "risk": 0.1628571428571429,
+            "share": 0.8578431372549018,
+            "first_crossing": null
+          },
+          "mixture": {
+            "cut": 0.6,
+            "accept": 273,
+            "errors": 32,
+            "coverage": 0.7735294117647059,
+            "joint": 0.09411764705882353,
+            "risk": 0.12167300380228137,
+            "share": 0.7735294117647059,
+            "first_crossing": null
+          },
+          "page": {
+            "cut": 0.4,
+            "accept": 323,
+            "errors": 58,
+            "coverage": 0.9137254901960783,
+            "joint": 0.16911764705882354,
+            "risk": 0.1850858369098713,
+            "share": 0.9137254901960783,
+            "first_crossing": null
+          },
+          "one": {
+            "cut": 0.4,
+            "accept": 323,
+            "errors": 58,
+            "coverage": 0.9137254901960783,
+            "joint": 0.16911764705882354,
+            "risk": 0.1850858369098713,
+            "share": 0.9137254901960783,
+            "first_crossing": null
+          },
+          "hb": {
+            "cut": 0.4,
+            "accept": 323,
+            "errors": 58,
+            "coverage": 0.9137254901960783,
+            "joint": 0.16911764705882354,
+            "risk": 0.1850858369098713,
+            "share": 0.9137254901960783,
+            "first_crossing": null
+          },
+          "crc": {
+            "cut": 0.0,
+            "accept": 353,
+            "errors": 78,
+            "coverage": 1.0,
+            "joint": 0.22598039215686272,
+            "risk": 0.22598039215686272,
+            "share": 1.0,
+            "first_crossing": null
+          },
+          "one_v3": {
+            "cut": 0.4,
+            "accept": 323,
+            "errors": 58,
+            "coverage": 0.9137254901960783,
+            "joint": 0.16911764705882354,
+            "risk": 0.1850858369098713,
+            "share": 0.9137254901960783,
+            "first_crossing": null
+          }
+        }
+      }
+    }
+  },
+  "candidate": {
+    "image_only": 0,
+    "transcript_only": 278,
+    "both": 711,
+    "neither": 1
+  },
+  "correct": {
+    "image_only": 35,
+    "transcript_only": 395,
+    "both": 393,
+    "neither": 167
+  }
+}

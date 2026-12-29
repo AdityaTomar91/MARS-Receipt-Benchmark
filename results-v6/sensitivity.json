@@ -1,0 +1,321 @@
+{
+  "estimate": 0.29109001433367804,
+  "anchor": 0.29109001433367804,
+  "groups": 200,
+  "acceptance": 0.6,
+  "target": 0.1,
+  "rows": [
+    {
+      "rho": 0,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9587,
+        "pooled": 10000,
+        "adaptive": 9999,
+        "adaptive_one": 8347,
+        "fixed_all": 10000,
+        "fixed_one": 8906,
+        "mixture": 10000,
+        "split": 10000,
+        "merged": 8802
+      },
+      "paired_discordances": {
+        "all_exact": [
+          413,
+          1
+        ],
+        "matched": [
+          1094,
+          0
+        ]
+      }
+    },
+    {
+      "rho": 0,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 232,
+        "pooled": 188,
+        "adaptive": 2,
+        "adaptive_one": 300,
+        "fixed_all": 16,
+        "fixed_one": 337,
+        "mixture": 16,
+        "split": 356,
+        "merged": 0
+      },
+      "paired_discordances": {
+        "all_exact": [
+          0,
+          230
+        ],
+        "matched": [
+          12,
+          333
+        ]
+      }
+    },
+    {
+      "rho": 0.25,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9589,
+        "pooled": 10000,
+        "adaptive": 9744,
+        "adaptive_one": 8380,
+        "fixed_all": 9888,
+        "fixed_one": 8907,
+        "mixture": 9554,
+        "split": 9994,
+        "merged": 7919
+      },
+      "paired_discordances": {
+        "all_exact": [
+          326,
+          171
+        ],
+        "matched": [
+          1007,
+          26
+        ]
+      }
+    },
+    {
+      "rho": 0.25,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 251,
+        "pooled": 571,
+        "adaptive": 19,
+        "adaptive_one": 298,
+        "fixed_all": 103,
+        "fixed_one": 314,
+        "mixture": 46,
+        "split": 868,
+        "merged": 0
+      },
+      "paired_discordances": {
+        "all_exact": [
+          13,
+          245
+        ],
+        "matched": [
+          71,
+          282
+        ]
+      }
+    },
+    {
+      "rho": 0.29109001433367804,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9631,
+        "pooled": 9999,
+        "adaptive": 9695,
+        "adaptive_one": 8370,
+        "fixed_all": 9847,
+        "fixed_one": 8909,
+        "mixture": 9446,
+        "split": 9993,
+        "merged": 7811
+      },
+      "paired_discordances": {
+        "all_exact": [
+          266,
+          202
+        ],
+        "matched": [
+          977,
+          39
+        ]
+      }
+    },
+    {
+      "rho": 0.29109001433367804,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 228,
+        "pooled": 625,
+        "adaptive": 43,
+        "adaptive_one": 293,
+        "fixed_all": 123,
+        "fixed_one": 309,
+        "mixture": 51,
+        "split": 1053,
+        "merged": 0
+      },
+      "paired_discordances": {
+        "all_exact": [
+          23,
+          208
+        ],
+        "matched": [
+          82,
+          268
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9597,
+        "pooled": 9998,
+        "adaptive": 9331,
+        "adaptive_one": 8460,
+        "fixed_all": 9636,
+        "fixed_one": 8949,
+        "mixture": 8784,
+        "split": 9978,
+        "merged": 7412
+      },
+      "paired_discordances": {
+        "all_exact": [
+          191,
+          457
+        ],
+        "matched": [
+          768,
+          81
+        ]
+      }
+    },
+    {
+      "rho": 0.5,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 249,
+        "pooled": 967,
+        "adaptive": 99,
+        "adaptive_one": 277,
+        "fixed_all": 185,
+        "fixed_one": 308,
+        "mixture": 22,
+        "split": 1976,
+        "merged": 0
+      },
+      "paired_discordances": {
+        "all_exact": [
+          74,
+          224
+        ],
+        "matched": [
+          104,
+          227
+        ]
+      }
+    },
+    {
+      "rho": 0.75,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9613,
+        "pooled": 9995,
+        "adaptive": 8876,
+        "adaptive_one": 8401,
+        "fixed_all": 9329,
+        "fixed_one": 8949,
+        "mixture": 7972,
+        "split": 9971,
+        "merged": 7040
+      },
+      "paired_discordances": {
+        "all_exact": [
+          103,
+          840
+        ],
+        "matched": [
+          486,
+          106
+        ]
+      }
+    },
+    {
+      "rho": 0.75,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 242,
+        "pooled": 1340,
+        "adaptive": 227,
+        "adaptive_one": 295,
+        "fixed_all": 286,
+        "fixed_one": 315,
+        "mixture": 30,
+        "split": 3283,
+        "merged": 12
+      },
+      "paired_discordances": {
+        "all_exact": [
+          153,
+          168
+        ],
+        "matched": [
+          127,
+          156
+        ]
+      }
+    },
+    {
+      "rho": 1,
+      "risk": 0.025,
+      "reps": 10000,
+      "counts": {
+        "one": 9599,
+        "pooled": 9984,
+        "adaptive": 8403,
+        "adaptive_one": 8403,
+        "fixed_all": 8912,
+        "fixed_one": 8912,
+        "mixture": 7012,
+        "split": 9962,
+        "merged": 6585
+      },
+      "paired_discordances": {
+        "all_exact": [
+          61,
+          1257
+        ],
+        "matched": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "rho": 1,
+      "risk": 0.105,
+      "reps": 10000,
+      "counts": {
+        "one": 239,
+        "pooled": 1603,
+        "adaptive": 289,
+        "adaptive_one": 289,
+        "fixed_all": 329,
+        "fixed_one": 329,
+        "mixture": 14,
+        "split": 4535,
+        "merged": 20
+      },
+      "paired_discordances": {
+        "all_exact": [
+          205,
+          155
+        ],
+        "matched": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
