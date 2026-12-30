@@ -52,13 +52,13 @@ def process(args):
     manifest.write_text(json.dumps(hashes))
     api.End()
     return len(hashes)
-def dataset(root):
+def dataset(root,cache_name='jp6'):
     import pyarrow.parquet as pq
     from cv2study import Data
     from amounts2 import amount
     from domains5 import norm
     rows={};seen=set();fit=set()
-    paths=[root/'jp6'/str(j) for j in range(8)]
+    paths=[root/cache_name/str(j) for j in range(8)]
     seals=[json.loads((folder/'seal').read_text()) for folder in paths]
     if sum(map(len,seals))!=1151:raise ValueError('Expected 1151 records')
     for j,folder in enumerate(paths):

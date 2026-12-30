@@ -1,5 +1,13 @@
 # MARS Receipt Benchmark
 
+## Version 7 · Whose error is controlled?
+
+See the [dated study plan](PLAN-v7.md), [historical follow-up plan](PLAN-v7-historical.md), [reproduction guide](REPRODUCE-v7.md) and [aggregate results](results-v7/). Run `python check7.py` offline to check the summaries. Both plans were posted on GitHub without independent registration.
+
+On 651 held-out retail customers, the monitored mixture covered 63.65% of work with 6.83% error. An exact test using one calibration invoice per customer covered 69.91% with 8.42% error. Both checks were below 10%. The planned comparison therefore favored the exact test for coverage. A separate analysis found that weighting invoices and customers differently could reverse the decision at a fixed cutoff. An earlier cohort of 1,508 disjoint customers did not confirm the discrepancy.
+
+The power study resamples intact groups at six sizes and asks how often a rule serves at least 35% of work within its risk budget. At a 1% digit error target, the monitored and exact procedures averaged 84.88% and 60.64% coverage across repeated allocations. In a paired image comparison, PP-OCRv5 recovered the annotated amount among candidates for 984 of 990 Japanese receipts and Tesseract for 711. Store names are proxy groups. The release includes no source records, identifiers or individual scores.
+
 ## Version 6 · Repeated observations in selective extraction
 
 Read the [dated plan](PLAN-v6.md), [reproduction guide](REPRODUCE-v6.md) and [aggregate results](results-v6/). Run `python check6.py` to check the public summaries offline. The GitHub plan is a public timestamp without independent registration.

@@ -1,0 +1,377 @@
+{
+  "0.01": {
+    "rules": {
+      "monitored": {
+        "issued": 1000,
+        "coverage": 0.8487723427087583,
+        "sd": 0.011529251925287977,
+        "allocation_quantiles": [
+          0.8334313375492997,
+          0.8402055283557732,
+          0.8445149938800489,
+          0.8608420351387189,
+          0.8706080426356589
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 0,
+        "check_exceedance": 0.0,
+        "safe35": 1000,
+        "conditional_coverage": 0.8487723427087583,
+        "risk_median": 0.005641245387234433
+      },
+      "terminal": {
+        "issued": 1000,
+        "coverage": 0.8471525510420915,
+        "sd": 0.010847243611927793,
+        "allocation_quantiles": [
+          0.8332495027539779,
+          0.839686766880865,
+          0.8435712889296886,
+          0.8510976068441454,
+          0.8700951833010336
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 0,
+        "check_exceedance": 0.0,
+        "safe35": 1000,
+        "conditional_coverage": 0.8471525510420915,
+        "risk_median": 0.005620146081437718
+      },
+      "exact": {
+        "issued": 739,
+        "coverage": 0.6063707615500366,
+        "sd": 0.36241113134205466,
+        "allocation_quantiles": [
+          0.0,
+          0.0,
+          0.7939568670950632,
+          0.84085965124779,
+          0.8969870397286822
+        ],
+        "zero_coverage": 261,
+        "nonempty": 739,
+        "above": 21,
+        "check_exceedance": 0.028416779431664412,
+        "safe35": 718,
+        "conditional_coverage": 0.8205287707037031,
+        "risk_median": 0.0049079754601227
+      },
+      "matched": {
+        "issued": 618,
+        "coverage": 0.5004544538752561,
+        "sd": 0.39537524537244234,
+        "allocation_quantiles": [
+          0.0,
+          0.0,
+          0.7626473675710593,
+          0.819280927002584,
+          0.896153802019584
+        ],
+        "zero_coverage": 382,
+        "nonempty": 618,
+        "above": 25,
+        "check_exceedance": 0.040453074433656956,
+        "safe35": 593,
+        "conditional_coverage": 0.809796850930835,
+        "risk_median": 0.0044465304894711725
+      },
+      "adaptive": {
+        "issued": 1000,
+        "coverage": 0.8002342823370315,
+        "sd": 0.016794833214975227,
+        "allocation_quantiles": [
+          0.7643521883074935,
+          0.7889786488562931,
+          0.7966357269141847,
+          0.8157854893410853,
+          0.8238921666751666
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 0,
+        "check_exceedance": 0.0,
+        "safe35": 1000,
+        "conditional_coverage": 0.8002342823370315,
+        "risk_median": 0.004218682811397551
+      },
+      "pooled": {
+        "issued": 1000,
+        "coverage": 0.8833292144787841,
+        "sd": 0.012962046190852596,
+        "allocation_quantiles": [
+          0.861493156492248,
+          0.8695438405242758,
+          0.8899355492656058,
+          0.8938711240310078,
+          0.8993241757190943
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 110,
+        "check_exceedance": 0.11,
+        "safe35": 890,
+        "conditional_coverage": 0.8833292144787841,
+        "risk_median": 0.009038467385140483
+      }
+    },
+    "delta": 0.24240158115872168,
+    "paired_range": [
+      -0.05263616359819124,
+      0.8657379959710322
+    ],
+    "wins": 718,
+    "losses": 134
+  },
+  "0.02": {
+    "rules": {
+      "monitored": {
+        "issued": 1000,
+        "coverage": 0.9255233399632803,
+        "sd": 0.01051238271556392,
+        "allocation_quantiles": [
+          0.9146675623470012,
+          0.9187015503875969,
+          0.921124031007752,
+          0.9257358284883721,
+          0.9471239576958385
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 9,
+        "check_exceedance": 0.009,
+        "safe35": 991,
+        "conditional_coverage": 0.9255233399632803,
+        "risk_median": 0.01206145644931918
+      },
+      "terminal": {
+        "issued": 1000,
+        "coverage": 0.9233422191622467,
+        "sd": 0.008909228503220243,
+        "allocation_quantiles": [
+          0.9142441860465116,
+          0.9183018410852714,
+          0.9205799291105672,
+          0.9235197368421052,
+          0.9459717653508772
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 9,
+        "check_exceedance": 0.009,
+        "safe35": 991,
+        "conditional_coverage": 0.9233422191622467,
+        "risk_median": 0.012021553642412055
+      },
+      "exact": {
+        "issued": 999,
+        "coverage": 0.9092850284322727,
+        "sd": 0.03720733141202017,
+        "allocation_quantiles": [
+          0.8590562366126071,
+          0.8950732800387597,
+          0.9178052325581396,
+          0.921875,
+          0.9470122207772337
+        ],
+        "zero_coverage": 1,
+        "nonempty": 999,
+        "above": 1,
+        "check_exceedance": 0.001001001001001001,
+        "safe35": 998,
+        "conditional_coverage": 0.9101952236559285,
+        "risk_median": 0.011550414304556477
+      },
+      "matched": {
+        "issued": 961,
+        "coverage": 0.8547785285342718,
+        "sd": 0.17572581690986488,
+        "allocation_quantiles": [
+          0.0,
+          0.8630299176356588,
+          0.8922974678702571,
+          0.9183608093635252,
+          0.9485898612811098
+        ],
+        "zero_coverage": 39,
+        "nonempty": 961,
+        "above": 19,
+        "check_exceedance": 0.019771071800208116,
+        "safe35": 942,
+        "conditional_coverage": 0.8894677716277541,
+        "risk_median": 0.008980813716151857
+      },
+      "adaptive": {
+        "issued": 1000,
+        "coverage": 0.918986276009792,
+        "sd": 0.0048802078048894556,
+        "allocation_quantiles": [
+          0.9034524333180335,
+          0.9172995397286822,
+          0.919452519379845,
+          0.9215554556813546,
+          0.9256904069767442
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 0,
+        "check_exceedance": 0.0,
+        "safe35": 1000,
+        "conditional_coverage": 0.918986276009792,
+        "risk_median": 0.01201997461630459
+      },
+      "pooled": {
+        "issued": 1000,
+        "coverage": 0.9452732148017817,
+        "sd": 0.0025128491691334023,
+        "allocation_quantiles": [
+          0.9403837081803346,
+          0.9434350775193798,
+          0.9453125,
+          0.9469253620971032,
+          0.9500968992248062
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 9,
+        "check_exceedance": 0.009,
+        "safe35": 991,
+        "conditional_coverage": 0.9452732148017817,
+        "risk_median": 0.017323875490434786
+      }
+    },
+    "delta": 0.01623831153100775,
+    "paired_range": [
+      -0.026283914728682082,
+      0.07946039244186039
+    ],
+    "wins": 472,
+    "losses": 87
+  },
+  "0.03": {
+    "rules": {
+      "monitored": {
+        "issued": 1000,
+        "coverage": 0.9634359672497619,
+        "sd": 0.013629468249355839,
+        "allocation_quantiles": [
+          0.9430027125407997,
+          0.9474240956072352,
+          0.9728944605943153,
+          0.9745934376274991,
+          0.9766836240310077
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 7,
+        "check_exceedance": 0.007,
+        "safe35": 993,
+        "conditional_coverage": 0.9634359672497619,
+        "risk_median": 0.026461405503535068
+      },
+      "terminal": {
+        "issued": 1000,
+        "coverage": 0.9599685623640012,
+        "sd": 0.014000997270587514,
+        "allocation_quantiles": [
+          0.9428061888004896,
+          0.9463803039575683,
+          0.9509184176526588,
+          0.9740822198422413,
+          0.976382126130491
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 7,
+        "check_exceedance": 0.007,
+        "safe35": 993,
+        "conditional_coverage": 0.9599685623640012,
+        "risk_median": 0.01801359150233113
+      },
+      "exact": {
+        "issued": 1000,
+        "coverage": 0.9465248314888481,
+        "sd": 0.01592617854120739,
+        "allocation_quantiles": [
+          0.91714964874031,
+          0.9425851905684755,
+          0.9453578683870529,
+          0.9482896011831905,
+          0.9764955789728682
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 5,
+        "check_exceedance": 0.005,
+        "safe35": 995,
+        "conditional_coverage": 0.9465248314888481,
+        "risk_median": 0.017412898796364446
+      },
+      "matched": {
+        "issued": 1000,
+        "coverage": 0.9277725212073303,
+        "sd": 0.02655124683181268,
+        "allocation_quantiles": [
+          0.868117525372297,
+          0.916703003875969,
+          0.9224089019787842,
+          0.9455869415544675,
+          0.9759770406211751
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 15,
+        "check_exceedance": 0.015,
+        "safe35": 985,
+        "conditional_coverage": 0.9277725212073303,
+        "risk_median": 0.012917543088249613
+      },
+      "adaptive": {
+        "issued": 1000,
+        "coverage": 0.9452732148017817,
+        "sd": 0.0025128491691334023,
+        "allocation_quantiles": [
+          0.9403837081803346,
+          0.9434350775193798,
+          0.9453125,
+          0.9469253620971032,
+          0.9500968992248062
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 0,
+        "check_exceedance": 0.0,
+        "safe35": 1000,
+        "conditional_coverage": 0.9452732148017817,
+        "risk_median": 0.017323875490434786
+      },
+      "pooled": {
+        "issued": 1000,
+        "coverage": 0.9746075235023121,
+        "sd": 0.0016991934749736727,
+        "allocation_quantiles": [
+          0.971656976744186,
+          0.9736474483204134,
+          0.9746770025839794,
+          0.9757146317829457,
+          0.9774900550795593
+        ],
+        "zero_coverage": 0,
+        "nonempty": 1000,
+        "above": 7,
+        "check_exceedance": 0.007,
+        "safe35": 993,
+        "conditional_coverage": 0.9746075235023121,
+        "risk_median": 0.026495282263305706
+      }
+    },
+    "delta": 0.016911135760913912,
+    "paired_range": [
+      -0.02876847141472858,
+      0.05620760658914727
+    ],
+    "wins": 571,
+    "losses": 58
+  }
+}

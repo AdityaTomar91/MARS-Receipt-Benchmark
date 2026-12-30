@@ -1,0 +1,388 @@
+{
+  "reference": [
+    {
+      "rank": 0,
+      "coverage": 0.04488831615120274,
+      "risk": 0.02870813397129187,
+      "information_all": 0.001717241053173816,
+      "information_one": 0.001715465450324028,
+      "necessary_all": 1111,
+      "necessary_one": 1112
+    },
+    {
+      "rank": 1,
+      "coverage": 0.10223367697594501,
+      "risk": 0.07563025210084034,
+      "information_all": 0.0003655288624157412,
+      "information_one": 0.000365196144524984,
+      "necessary_all": 5216,
+      "necessary_one": 5221
+    },
+    {
+      "rank": 2,
+      "coverage": 0.10609965635738831,
+      "risk": 0.07287449392712551,
+      "information_all": 0.0004747241798572578,
+      "information_one": 0.00047431317374420573,
+      "necessary_all": 4016,
+      "necessary_one": 4020
+    },
+    {
+      "rank": 3,
+      "coverage": 0.1402491408934708,
+      "risk": 0.07350689127105665,
+      "information_all": 0.0005972197263293869,
+      "information_one": 0.0005966917206674121,
+      "necessary_all": 3193,
+      "necessary_one": 3196
+    },
+    {
+      "rank": 4,
+      "coverage": 0.17375429553264607,
+      "risk": 0.08899876390605685,
+      "information_all": 0.00012095595177015891,
+      "information_one": 0.00012086339084332665,
+      "necessary_all": 15762,
+      "necessary_one": 15774
+    },
+    {
+      "rank": 5,
+      "coverage": 0.18964776632302408,
+      "risk": 0.09513023782559454,
+      "information_all": 2.5377774179243825e-05,
+      "information_one": 2.5355339110441002e-05,
+      "necessary_all": 75123,
+      "necessary_one": 75189
+    },
+    {
+      "rank": 6,
+      "coverage": 0.21091065292096223,
+      "risk": 0.1160896130346232,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 7,
+      "coverage": 0.2457044673539519,
+      "risk": 0.13636363636363635,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 8,
+      "coverage": 0.2714776632302406,
+      "risk": 0.13765822784810125,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 9,
+      "coverage": 0.2985395189003437,
+      "risk": 0.16402877697841725,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 10,
+      "coverage": 0.3236683848797251,
+      "risk": 0.1831453218314532,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 11,
+      "coverage": 0.3584621993127147,
+      "risk": 0.1941282204913122,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 12,
+      "coverage": 0.3698453608247423,
+      "risk": 0.21022067363530778,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 13,
+      "coverage": 0.40120274914089354,
+      "risk": 0.22912205567451818,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 14,
+      "coverage": 0.44759450171821313,
+      "risk": 0.27447216890595005,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 15,
+      "coverage": 0.46950171821305847,
+      "risk": 0.2891125343092406,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 16,
+      "coverage": 0.5042955326460482,
+      "risk": 0.31005110732538327,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 17,
+      "coverage": 0.5171821305841925,
+      "risk": 0.3222591362126245,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 18,
+      "coverage": 0.5281357388316151,
+      "risk": 0.33021553477023174,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 19,
+      "coverage": 0.5500429553264605,
+      "risk": 0.34986333463490815,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 20,
+      "coverage": 0.560352233676976,
+      "risk": 0.35722499041778455,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 21,
+      "coverage": 0.5945017182130584,
+      "risk": 0.38005780346820806,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 22,
+      "coverage": 0.6131872852233676,
+      "risk": 0.3989492119089317,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 23,
+      "coverage": 0.6428264604810996,
+      "risk": 0.4126294687604411,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 24,
+      "coverage": 0.6647336769759449,
+      "risk": 0.42617124394184175,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 25,
+      "coverage": 0.673754295532646,
+      "risk": 0.4319413452343003,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 26,
+      "coverage": 0.6922250859106529,
+      "risk": 0.44523735650015517,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 27,
+      "coverage": 0.6999570446735395,
+      "risk": 0.4458422829088678,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 28,
+      "coverage": 0.7469931271477662,
+      "risk": 0.46693502012650945,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 29,
+      "coverage": 0.761168384879725,
+      "risk": 0.4717832957110609,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 30,
+      "coverage": 0.8107817869415808,
+      "risk": 0.4882119205298012,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 31,
+      "coverage": 0.8378436426116838,
+      "risk": 0.49705203793899,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 32,
+      "coverage": 0.8513745704467354,
+      "risk": 0.5050454086781029,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 33,
+      "coverage": 0.8857388316151201,
+      "risk": 0.5155189136760427,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 34,
+      "coverage": 0.8896048109965635,
+      "risk": 0.5176243360695316,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 35,
+      "coverage": 0.8934707903780068,
+      "risk": 0.5197115384615385,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 36,
+      "coverage": 0.9243986254295532,
+      "risk": 0.5329925650557621,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 37,
+      "coverage": 0.9473797250859107,
+      "risk": 0.5438676037179777,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 38,
+      "coverage": 0.9903350515463918,
+      "risk": 0.5623509000216872,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    },
+    {
+      "rank": 39,
+      "coverage": 0.9916237113402062,
+      "risk": 0.5629196447909897,
+      "information_all": 0.0,
+      "information_one": 0.0,
+      "necessary_all": null,
+      "necessary_one": null
+    }
+  ],
+  "first35": 11,
+  "sufficient": {
+    "all_records": null,
+    "one_draw": null
+  },
+  "post_plan_pilot_stake": {
+    "issued": 0,
+    "coverage": 0.0,
+    "sd": 0.0,
+    "allocation_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "zero_coverage": 1000,
+    "nonempty": 0,
+    "above": 0,
+    "check_exceedance": null,
+    "safe35": 0,
+    "conditional_coverage": null,
+    "risk_median": null
+  }
+}

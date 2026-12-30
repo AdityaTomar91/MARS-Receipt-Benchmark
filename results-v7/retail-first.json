@@ -1,0 +1,87 @@
+{
+  "cohort": {
+    "source_lines": 541909,
+    "positive_lines": 397884,
+    "excluded_invoices": 0,
+    "used_lines": 397884,
+    "train_groups": 1735,
+    "train_pages": 7432,
+    "groups": 2603,
+    "units": 11100,
+    "pilot": 650,
+    "calibration": 1302,
+    "check": 651,
+    "check_units": 3115,
+    "available": 11100,
+    "correct": 9415,
+    "feasible": 11100,
+    "singletons": 657,
+    "max_size": 209,
+    "population_groups": 1953,
+    "population_units": 8390
+  },
+  "first": {
+    "0.1": {
+      "rules": {
+        "monitored": {
+          "index": 5,
+          "coverage": 0.6365451995411392,
+          "joint": 0.04349941684103702,
+          "risk": 0.0683367290687198,
+          "accepted": 2063,
+          "wrong": 126
+        },
+        "terminal": {
+          "index": 2,
+          "coverage": 0.5613516862446448,
+          "joint": 0.034647579096402766,
+          "risk": 0.06172169772605417,
+          "accepted": 1851,
+          "wrong": 95
+        },
+        "exact": {
+          "index": 7,
+          "coverage": 0.6990577189757338,
+          "joint": 0.05883739651930291,
+          "risk": 0.08416672174868771,
+          "accepted": 2247,
+          "wrong": 159
+        },
+        "matched": {
+          "index": 0,
+          "coverage": 0.5264219369235095,
+          "joint": 0.029745464401661342,
+          "risk": 0.05650498642875409,
+          "accepted": 1715,
+          "wrong": 77
+        },
+        "adaptive": {
+          "index": 5,
+          "coverage": 0.6365451995411392,
+          "joint": 0.04349941684103702,
+          "risk": 0.0683367290687198,
+          "accepted": 2063,
+          "wrong": 126
+        },
+        "pooled": {
+          "index": 9,
+          "coverage": 0.7568720858107016,
+          "joint": 0.07507937150393319,
+          "risk": 0.09919690910983207,
+          "accepted": 2418,
+          "wrong": 196
+        }
+      },
+      "delta": -0.06251251943459504,
+      "conditional_ci": [
+        -0.07745792137678503,
+        -0.04820763632817791
+      ],
+      "grid_points": 41,
+      "entry_rank": 20,
+      "sequence": 21,
+      "initial_eligible_groups": 958,
+      "pilot_coverage": 0.5261567794452688
+    }
+  }
+}

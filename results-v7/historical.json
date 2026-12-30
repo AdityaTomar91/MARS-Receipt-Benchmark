@@ -1,0 +1,22 @@
+{
+  "customers": 1508,
+  "invoices": 3026,
+  "singletons": 863,
+  "accepted": 2443,
+  "wrong": 280,
+  "group_coverage": 0.8012924056844566,
+  "volume_coverage": 0.8073364177131527,
+  "group_risk": 0.11789839807096562,
+  "volume_risk": 0.11461318051575932,
+  "delta": 0.0032852175552063045,
+  "undefined": 0,
+  "interval": [
+    -0.007349241774189787,
+    0.013459713944892576
+  ],
+  "seen_invoices_excluded": 15411,
+  "ambiguous": 0,
+  "positive_lines": 393160,
+  "customer_overlap": 0,
+  "invoice_overlap": 0
+}

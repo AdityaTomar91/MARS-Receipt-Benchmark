@@ -1,0 +1,205 @@
+{
+  "cohort": {
+    "groups": 127,
+    "units": 415,
+    "pilot": 25,
+    "calibration": 71,
+    "check": 31,
+    "check_units": 84,
+    "available": 371,
+    "correct": 312,
+    "feasible": 414,
+    "singletons": 53,
+    "max_size": 62,
+    "population_groups": 102,
+    "population_units": 326
+  },
+  "first": {
+    "0.05": {
+      "rules": {
+        "monitored": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "terminal": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "exact": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "matched": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "adaptive": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "pooled": {
+          "index": 4,
+          "coverage": 0.39166666666666666,
+          "joint": 0.0,
+          "risk": 0.0,
+          "accepted": 23,
+          "wrong": 0
+        }
+      },
+      "delta": 0.0,
+      "conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "grid_points": 34,
+      "entry_rank": 11,
+      "sequence": 23,
+      "initial_eligible_groups": 33,
+      "pilot_coverage": 0.37333333333333335
+    },
+    "0.1": {
+      "rules": {
+        "monitored": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "terminal": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "exact": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "matched": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "adaptive": {
+          "index": -1,
+          "coverage": 0.0,
+          "joint": 0.0,
+          "risk": null,
+          "accepted": 0,
+          "wrong": 0
+        },
+        "pooled": {
+          "index": 9,
+          "coverage": 0.6094086021505376,
+          "joint": 0.08064516129032258,
+          "risk": 0.13233348037053375,
+          "accepted": 34,
+          "wrong": 3
+        }
+      },
+      "delta": 0.0,
+      "conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "grid_points": 34,
+      "entry_rank": 13,
+      "sequence": 21,
+      "initial_eligible_groups": 34,
+      "pilot_coverage": 0.4480952380952381
+    },
+    "0.2": {
+      "rules": {
+        "monitored": {
+          "index": 13,
+          "coverage": 0.7475806451612903,
+          "joint": 0.10080645161290322,
+          "risk": 0.1348435814455232,
+          "accepted": 43,
+          "wrong": 6
+        },
+        "terminal": {
+          "index": 13,
+          "coverage": 0.7475806451612903,
+          "joint": 0.10080645161290322,
+          "risk": 0.1348435814455232,
+          "accepted": 43,
+          "wrong": 6
+        },
+        "exact": {
+          "index": 13,
+          "coverage": 0.7475806451612903,
+          "joint": 0.10080645161290322,
+          "risk": 0.1348435814455232,
+          "accepted": 43,
+          "wrong": 6
+        },
+        "matched": {
+          "index": 6,
+          "coverage": 0.5771505376344086,
+          "joint": 0.04838709677419355,
+          "risk": 0.08383791336748952,
+          "accepted": 33,
+          "wrong": 2
+        },
+        "adaptive": {
+          "index": 13,
+          "coverage": 0.7475806451612903,
+          "joint": 0.10080645161290322,
+          "risk": 0.1348435814455232,
+          "accepted": 43,
+          "wrong": 6
+        },
+        "pooled": {
+          "index": 15,
+          "coverage": 0.8221326164874552,
+          "joint": 0.17535842293906811,
+          "risk": 0.21329700272479565,
+          "accepted": 49,
+          "wrong": 12
+        }
+      },
+      "delta": 0.0,
+      "conditional_ci": [
+        0.0,
+        0.0
+      ],
+      "grid_points": 34,
+      "entry_rank": 13,
+      "sequence": 21,
+      "initial_eligible_groups": 34,
+      "pilot_coverage": 0.4480952380952381
+    }
+  }
+}
