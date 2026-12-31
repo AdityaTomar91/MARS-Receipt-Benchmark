@@ -31,6 +31,8 @@ def audit(root):
     release=Path(__file__).resolve().parent/"results-v7"
     from check7 import verify as verify7
     summary["v7_aggregates"]=verify7(release)
+    from check9 import verify as verify9
+    summary["v9_aggregates"]=verify9(Path(__file__).resolve().parent/"results-v9")
     return summary
 
 if __name__=="__main__":

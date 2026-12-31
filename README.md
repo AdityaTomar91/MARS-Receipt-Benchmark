@@ -1,5 +1,22 @@
 # MARS Receipt Benchmark
 
+## Version 9 · Selective extraction under a review budget
+
+Where do receipt errors arise, and which ones could a three-amount shortlist resolve? This release extends the v4 extraction study with nested grouped evaluation on 2,850 Portuguese, English and Japanese images. It includes the earlier network, multi-field and uncertainty controls as separate experiments. The earlier releases remain available below.
+
+**Start here** · [Study plan](PLAN-v9.md) · [Reproduction guide](REPRODUCE-v9.md) · [Aggregate results](results-v9/) · [Offline review queue](queue9.py)
+
+Run `python check9.py` without data or extra packages. Run `python explain9.py` to see where the errors occurred and which ones each queue reached. The UiPath audit now checks v9 automatically. All individual scores, source images, group records and manuscript files remain outside the public release.
+
+| Image pipeline | Eligible pages | Selected pages | Mean first-choice errors | Mean recoverable by inspecting all top-three lists | Mean flagged with the alternative score | Mean flagged by low confidence |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Portugal, PP-OCRv4 | 760 | 380 | 6 | 3 | 0 | 0.5 |
+| SROIE, English Tesseract | 957 | 478 | 95 | 55.5 | 17 | 15 |
+| JaWildText, PP-OCRv5 | 1,133 | 566 | 15.5 | 10.5 | 2.5 | 1 |
+| Portugal, historical Tesseract | 760 | 380 | 115 | 45.5 | 12 | 3 |
+
+Rows average two five-fold repetitions. Each routing policy flags at most one in ten selected pages. A flagged error counts only when the correct total is the second or third suggestion. The first three paired intervals all include zero. The historical contrast used a different preprocessing pipeline and is exploratory. No human accuracy or cost reduction was measured. The same Portuguese pages appear twice. These datasets were previously studied, and the dated GitHub plan has no independent registration.
+
 ## Version 7 · Whose error is controlled?
 
 See the [dated study plan](PLAN-v7.md), [historical follow-up plan](PLAN-v7-historical.md), [reproduction guide](REPRODUCE-v7.md) and [aggregate results](results-v7/). Run `python check7.py` offline to check the summaries. Both plans were posted on GitHub without independent registration.
